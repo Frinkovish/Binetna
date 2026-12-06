@@ -114,7 +114,7 @@ Avant chaque nouveau niveau, les deux joueurs doivent confirmer. Ils peuvent aus
 
 | Champ | Rôle |
 |---|---|
-| `unlockAfterLevel` | Les dés s'ouvrent quand ce niveau est terminé (ou dépassé lors d'une soirée). `null` = toujours ouverts. |
+| `unlockAtLevel` | Les dés s'ouvrent dès que ce niveau est débloqué (ou atteint lors d'une soirée). `5` = disponibles dès le niveau 5. `null` = toujours ouverts. |
 | `rerollsPerPlayerPerNight` | Relances par joueur et par soirée (de midi à midi). |
 | `downgradeSeconds` | Durée du chrono « Juste une minute ». |
 | `defaultMaxDifficulty` | Difficulté maximale proposée au départ (1 conseillé). |
@@ -139,6 +139,7 @@ Les textes des dés sont traduits en français depuis l'anglais (gardé dans `en
 | `progression.requireBothPlayersToStartLevel` | `false` pour supprimer la double confirmation. |
 | `showTranslationByDefault` / `soundEffectsByDefault` | Valeurs par défaut des réglages. |
 | `features` | Fonctions activées : `planner` (soirée guidée) et `dice` (dés). Supprimez une ligne pour désactiver la fonction. |
+| `admin.unlockAllToggle` | `true` : affiche l'interrupteur « Débloquer tous les niveaux » dans les Réglages (section Admin), pratique pour tester. Il ouvre aussi les dés. `false` le cache et le désactive pour tout le monde, à mettre avant la version publique. |
 | `access.passwordHash` | Mot de passe demandé à l'ouverture (voir ci-dessous). Supprimez le bloc `access` pour ne plus demander de mot de passe. |
 
 ### Changer le mot de passe

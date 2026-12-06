@@ -18,6 +18,7 @@ export function defaultState(content) {
     language: content.config.defaultLanguage,
     showTranslation: content.config.showTranslationByDefault,
     sound: content.config.soundByDefault,
+    unlockAll: false, // admin switch: every level and the dice are open
     mode: 'free',
     // Free mode
     currentLevel: null,
@@ -146,8 +147,18 @@ export class Game {
     return this.state.completed.includes(level);
   }
 
+  /** Admin switch from the settings (only when config.admin.unlockAllToggle is true). */
+  get unlockAll() {
+    return !!(this.config.adminUnlockAll && this.state.unlockAll);
+  }
+
+  setUnlockAll(on) {
+    this.state.unlockAll = !!on;
+    this.#commit();
+  }
+
   isUnlocked(level) {
-    if (level === this.content.firstLevel || !this.config.unlockOnlyAfterCompletion) return true;
+    if (this.unlockAll || level === this.content.firstLevel || !this.config.unlockOnlyAfterCompletion) return true;
     const prev = this.content.previousLevel(level);
     return prev == null || this.hasEverCompleted(prev);
   }
@@ -549,8 +560,8 @@ export class Game {
   isDiceUnlocked() {
     const dice = this.content.dice;
     if (!dice) return false;
-    const n = dice.unlockAfterLevel;
-    return n == null || this.hasEverCompleted(n) || this.state.reachedLevel > n;
+    const n = dice.unlockAtLevel;
+    return n == null || this.isUnlocked(n) || this.state.reachedLevel >= n;
   }
 
   /** Both players agreed to the dice for tonight. */
@@ -646,8 +657,8 @@ export class Game {
 
   /** Erases all progress; keeps language and preferences. */
   reset() {
-    const { language, showTranslation, sound } = this.state;
-    this.state = { ...defaultState(this.content), language, showTranslation, sound };
+    const { language, showTranslation, sound, unlockAll } = this.state;
+    this.state = { ...defaultState(this.content), language, showTranslation, sound, unlockAll };
     this.phase = 'idle';
     this.#commit();
   }

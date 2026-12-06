@@ -458,6 +458,7 @@ h1, h2, p { margin: 0; }
 .row > span:first-child .ic { color: var(--accent); }
 .row.static { flex-wrap: wrap; cursor: default; }
 .row.static .segmented { box-shadow: none; background: var(--lvl-softer); }
+.settings-heading { font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 14px 4px 0; }
 .row.danger { color: var(--danger); justify-content: center; margin-top: 14px; }
 .switch { position: relative; width: 50px; height: 30px; flex: none; border-radius: 999px; background: #E9D9DE; transition: background 0.2s; }
 .switch i { position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: var(--white); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.18); transition: transform 0.2s; }

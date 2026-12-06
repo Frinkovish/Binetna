@@ -344,10 +344,10 @@ export function startApp(root, game) {
       <button data-action="pause">${icon('pause', { size: 18 })}<span>${esc(t('action.pause'))}</span></button>
     </div>`;
 
-  /** Dice shortcut in the game header, on levels above the dice unlock level. */
+  /** Dice shortcut in the game header, from the dice level up. */
   function diceHeaderBtn(level) {
     const d = content.dice;
-    if (!d || !game.isDiceUnlocked() || (d.unlockAfterLevel != null && level <= d.unlockAfterLevel)) return '';
+    if (!d || !game.isDiceUnlocked() || (d.unlockAtLevel != null && level < d.unlockAtLevel)) return '';
     return iconBtn('dice', 'open-dice', tr(d.name), 'style="margin-inline-start:auto"');
   }
 
@@ -531,7 +531,7 @@ export function startApp(root, game) {
           <span class="lvl-icon">${icon('crown', { size: 26 })}</span>
           <span class="lvl-body">
             <strong>${esc(tr(d.name))}</strong>
-            <small>${esc(locked ? t('dice.locked', { level: d.unlockAfterLevel }) : tr(d.tagline ?? d.name))}</small>
+            <small>${esc(locked ? t('dice.locked', { level: d.unlockAtLevel }) : tr(d.tagline ?? d.name))}</small>
           </span>
           <span class="lvl-end">${icon(locked ? 'lock' : 'chevron', { size: 20 })}</span>
         </button>
@@ -650,6 +650,7 @@ export function startApp(root, game) {
           ${sw(game.state.sound, 'toggle-sound', t('settings.sound'))}
           <button class="row" data-action="nav" data-to="rules"><span>${icon('consent', { size: 20 })} ${esc(t('settings.rules'))}</span>${icon('chevron', { size: 20 })}</button>
           ${content.config.access ? `<button class="row stacked" data-action="lock"><span>${icon('lock', { size: 20 })} ${esc(t('settings.lock'))}</span><small>${esc(t('settings.lockHint'))}</small></button>` : ''}
+          ${content.config.adminUnlockAll ? `<h2 class="settings-heading">${esc(t('settings.admin'))}</h2>${sw(game.unlockAll, 'toggle-unlock-all', t('settings.unlockAll'))}` : ''}
           <button class="row danger" data-action="reset"><span>${esc(t('settings.reset'))}</span></button>
         </section>
         <p class="version">BINATNA · v0.1</p>
@@ -1049,7 +1050,7 @@ export function startApp(root, game) {
     'open-dice': () => {
       if (!game.isDiceUnlocked()) {
         sound('tap');
-        showToast(t('dice.locked', { level: content.dice.unlockAfterLevel }));
+        showToast(t('dice.locked', { level: content.dice.unlockAtLevel }));
         return;
       }
       ui.diceFromPlan = game.inPlan && game.current?.kind === 'dice';
@@ -1100,6 +1101,11 @@ export function startApp(root, game) {
       if (ds.face == null) return;
       game.downgradeFace();
       startTimer({ id: `dice-${ds.face}`, duration: content.dice.downgradeSeconds });
+      render();
+    },
+    'toggle-unlock-all': () => {
+      game.setUnlockAll(!game.unlockAll);
+      showToast(t(game.unlockAll ? 'settings.unlockAllOn' : 'settings.unlockAllOff'));
       render();
     },
     lock: () => {

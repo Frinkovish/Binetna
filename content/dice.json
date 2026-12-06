@@ -1,6 +1,6 @@
 {
   "_comment": "Spicy dice. Each face: category (id from 'categories'), difficulty 1-3, texts. 'en' = original text for translators (not shown). Derja translation to do.",
-  "unlockAfterLevel": 5,
+  "unlockAtLevel": 5,
   "rerollsPerPlayerPerNight": 1,
   "downgradeSeconds": 60,
   "defaultMaxDifficulty": 1,

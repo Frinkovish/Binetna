@@ -65,6 +65,8 @@ export function parseConfig(j, source = 'config.json') {
     // Optional features: { planner: 'planner.json', dice: 'dice.json' }. Remove a key to switch it off.
     features: j.features ?? {},
     access: parseAccess(j.access, source),
+    // Shows the "unlock all levels" switch in the settings (for testing). false hides it and disables it.
+    adminUnlockAll: j.admin?.unlockAllToggle ?? false,
   };
 }
 
@@ -276,7 +278,9 @@ export function parseDice(j, source = 'dice.json') {
   });
   if (!faces.length) throw new ContentError(source, 'aucune face définie');
   return {
-    unlockAfterLevel: j.unlockAfterLevel ?? null,
+    // Dice open as soon as this level is unlocked (null = always open).
+    // Legacy "unlockAfterLevel": N means the same as "unlockAtLevel": N + 1.
+    unlockAtLevel: j.unlockAtLevel ?? (j.unlockAfterLevel != null ? j.unlockAfterLevel + 1 : null),
     rerollsPerPlayer: j.rerollsPerPlayerPerNight ?? 1,
     downgradeSeconds: j.downgradeSeconds ?? 60,
     defaultMaxDifficulty: [1, 2, 3].includes(j.defaultMaxDifficulty) ? j.defaultMaxDifficulty : 1,

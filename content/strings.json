@@ -410,8 +410,8 @@
       "derja": "9oul"
     },
     "dice.locked": {
-      "fr": "Disponible après le niveau {level}",
-      "derja": "Ba3d el niveau {level}"
+      "fr": "Disponibles dès le niveau {level}",
+      "derja": "Men el niveau {level}"
     },
     "dice.backToPlan": {
       "fr": "Retour à la soirée",
@@ -456,6 +456,22 @@
     "settings.lockHint": {
       "fr": "Le mot de passe sera demandé à la prochaine ouverture.",
       "derja": "El mot de passe yetlab mara jeya."
+    },
+    "settings.admin": {
+      "fr": "Admin",
+      "derja": "Admin"
+    },
+    "settings.unlockAll": {
+      "fr": "Débloquer tous les niveaux",
+      "derja": "7ell el niveauwet lkol"
+    },
+    "settings.unlockAllOn": {
+      "fr": "Tous les niveaux sont débloqués",
+      "derja": "El niveauwet lkol ma7loulin"
+    },
+    "settings.unlockAllOff": {
+      "fr": "Déblocage normal rétabli",
+      "derja": "Rja3na lel normal"
     }
   }
 }

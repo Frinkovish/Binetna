@@ -41,5 +41,8 @@
   },
   "access": {
     "passwordHash": "56b616b4b8729fbc9be7aa7a4ed726e9442eadafd286102810971ba5a1a7c399"
+  },
+  "admin": {
+    "unlockAllToggle": true
   }
 }

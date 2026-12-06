@@ -329,11 +329,50 @@ test('dice: one re-roll per player per night, reset the next night', () => {
   assert.equal(nightKey(new Date('2026-12-06T02:00:00').getTime()), '2026-12-05');
 });
 
-test('dice unlock after level 5 is completed or a level above 5 was reached', () => {
-  const game = new Game(realContent());
+test('dice open as soon as level 5 is unlocked or reached', () => {
+  let game = new Game(realContent());
   assert.equal(game.isDiceUnlocked(), false);
-  game.state.reachedLevel = 6;
+  game.state.completed = [1, 2, 3];
+  assert.equal(game.isDiceUnlocked(), false);
+  game.state.completed = [1, 2, 3, 4]; // level 5 is now playable
   assert.equal(game.isDiceUnlocked(), true);
+  game = new Game(realContent());
+  game.state.reachedLevel = 5; // a guided evening got to level 5
+  assert.equal(game.isDiceUnlocked(), true);
+});
+
+test('admin switch unlocks every level and the dice, survives reset, and obeys config', () => {
+  const content = realContent();
+  const game = new Game(content);
+  assert.ok(!game.isUnlocked(7));
+  game.setUnlockAll(true);
+  assert.ok(content.levels.every((l) => game.isUnlocked(l.level)));
+  assert.ok(game.isDiceUnlocked());
+  game.reset();
+  assert.ok(game.unlockAll);
+  game.setUnlockAll(false);
+  assert.ok(!game.isUnlocked(7));
+  // Hidden in config: the saved switch has no effect.
+  const off = new Game({ ...content, config: { ...content.config, adminUnlockAll: false } });
+  off.state.unlockAll = true;
+  assert.ok(!off.isUnlocked(7) && !off.unlockAll);
+});
+
+test('dice: legacy unlockAfterLevel N means unlockAtLevel N + 1', async () => {
+  const { parseDice } = await import('../js/content.js');
+  const face = { face: 1, category: 'a', difficulty: 1, title: { fr: 'x' } };
+  const base = { categories: [{ id: 'a', name: { fr: 'A' }, color: '#000000' }], faces: [face] };
+  assert.equal(parseDice({ ...base, unlockAfterLevel: 4 }).unlockAtLevel, 5);
+  assert.equal(parseDice({ ...base, unlockAtLevel: 5 }).unlockAtLevel, 5);
+  assert.equal(parseDice(base).unlockAtLevel, null);
+});
+
+test('planner: the Équilibré evening ends level 5 with a dice roll', () => {
+  const content = realContent();
+  const plan = buildPlan(content, { pace: content.planner.paces.find((p) => p.id === 'average'), minutes: 60, withDice: true, random: () => 0.3 });
+  const dice = plan.filter((i) => i.k === 'dice');
+  assert.equal(dice.length, 1);
+  assert.equal(dice[0].level, 5);
 });
 
 // ---------- password ----------

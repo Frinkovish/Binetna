@@ -73,6 +73,7 @@ This is a privacy screen, not access control. The site is static, so the JS and 
 ## Game rules (as implemented)
 
 - Level 1 is open; each next level unlocks once the previous one has been completed.
+- **Admin switch**: with `"admin": { "unlockAllToggle": true }` in `config.json`, Réglages shows "Débloquer tous les niveaux". It opens every level and the dice on this device and survives a reset. Set it to `false` before release: that hides the switch and ignores any saved value.
 - Starting a level (or replaying one) needs both players to tap "d'accord". Resuming a level in progress doesn't.
 - Cards are drawn at random from the level's unused cards (or in file order for sequential levels) and never repeat within a run.
   - **Passer** counts the card as played (no penalty).
@@ -93,7 +94,7 @@ This is a privacy screen, not access control. The site is static, so the JS and 
 
 - **Pace** (in `planner.json`) sets the levels it climbs through, how the time is shared between them (`weights`), the share of challenges vs questions, and the number of dice rolls.
   - Doux: levels 1–3, more questions.
-  - Équilibré: levels 1–5.
+  - Équilibré: levels 1–5, one dice roll at the end of level 5.
   - Intense: levels 3–7, more challenges, one dice roll at the end of levels 6 and 7.
 - **Duration** sets how many cards fit, using a time estimate per card. Questions count 2 min and challenges 3 min; timed challenges count their timer + 1 min; any card can override this with `"estimate"` in minutes.
 - **Card choice**:
@@ -109,7 +110,7 @@ This is a privacy screen, not access control. The site is static, so the JS and 
 
 ### Spicy dice
 
-The dice have their own screen, reachable from the home screen, the levels list, the game header on levels 6+, and dice items in a guided evening. They unlock after level 5 (`unlockAfterLevel`), and both players agree once per night.
+The dice have their own screen, reachable from the home screen, the levels list, the game header from level 5, and dice items in a guided evening. They open as soon as level 5 is unlocked or reached in an evening (`unlockAtLevel` in `dice.json`), and both players agree once per night.
 
 - **Filters**: "Au hasard" or a category (she gives / he gives / together), plus a maximum difficulty that starts at 1.
 - **No repeats**: a face isn't shown again the same night until every face in the current filter has come up.
