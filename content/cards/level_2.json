@@ -1,0 +1,167 @@
+{
+  "cards": [
+    {
+      "id": "L2-Q01",
+      "level": 2,
+      "type": "question",
+      "text": {
+        "fr": "Quelle tenue préfères-tu me voir porter ?",
+        "derja": "Anehi el lebsa elli t7eb tchoufni biha ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-Q02",
+      "level": 2,
+      "type": "question",
+      "text": {
+        "fr": "À quel moment m'as-tu trouvé·e le plus séduisant·e ?",
+        "derja": "Waqtech kont nchaddek akther ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-Q03",
+      "level": 2,
+      "type": "question",
+      "text": {
+        "fr": "Quelle partie de mon corps préfères-tu ?",
+        "derja": "Anehi a7la blasa fi jesmi 3andek ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-Q04",
+      "level": 2,
+      "type": "question",
+      "text": {
+        "fr": "Décris ton rendez-vous idéal avec moi.",
+        "derja": "Ousef el rendez-vous el parfait m3aya fi 5ayalek."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-Q05",
+      "level": 2,
+      "type": "question",
+      "text": {
+        "fr": "Qu'est-ce qui te donne immédiatement envie de m'embrasser ?",
+        "derja": "Chnowa y5allik direct t7eb tbousni ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-Q06",
+      "level": 2,
+      "type": "question",
+      "text": {
+        "fr": "Raconte un rêve dans lequel j'apparaissais.",
+        "derja": "A7kili 3la 7olm kont fih ena."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-Q07",
+      "level": 2,
+      "type": "question",
+      "text": {
+        "fr": "Quel geste de ma part te fait craquer ?",
+        "derja": "Anehi el 7araka mte3i elli tdhawwbek ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-Q08",
+      "level": 2,
+      "type": "question",
+      "text": {
+        "fr": "Si tout recommençait, où aimerais-tu notre premier baiser ?",
+        "derja": "Ken nebdew men jdid, win t7eb tkoun awel bousa mte3na ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-C01",
+      "level": 2,
+      "type": "challenge",
+      "text": {
+        "fr": "Chuchote quelque chose de très séduisant à l'oreille de ton/ta partenaire.",
+        "derja": "Wachwech 7aja tchahi barcha fi wedhen chrikek."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-C02",
+      "level": 2,
+      "type": "challenge",
+      "text": {
+        "fr": "Séduis ton/ta partenaire uniquement avec ton regard pendant 30 secondes.",
+        "derja": "Chadd chrikek b 3inik barka 30 seconde."
+      },
+      "duration": 30,
+      "is_active": true
+    },
+    {
+      "id": "L2-C03",
+      "level": 2,
+      "type": "challenge",
+      "text": {
+        "fr": "Embrasse tendrement ton/ta partenaire dans le cou.",
+        "derja": "Bous chrikek b 7nana fi rogbtou."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-C04",
+      "level": 2,
+      "type": "challenge",
+      "text": {
+        "fr": "Improvise un défilé de mode devant ton/ta partenaire.",
+        "derja": "A3mel défilé de mode improvisé 9oddem chrikek."
+      },
+      "duration": 60,
+      "is_active": true
+    },
+    {
+      "id": "L2-C05",
+      "level": 2,
+      "type": "challenge",
+      "text": {
+        "fr": "Décris en détail ton baiser idéal.",
+        "derja": "Ousef bel tafsil el bousa el parfaite 3andek."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-C06",
+      "level": 2,
+      "type": "challenge",
+      "text": {
+        "fr": "Masse les mains de ton/ta partenaire pendant une minute.",
+        "derja": "A3mel massage l yeddin chrikek d9i9a."
+      },
+      "duration": 60,
+      "is_active": true
+    },
+    {
+      "id": "L2-C07",
+      "level": 2,
+      "type": "challenge",
+      "text": {
+        "fr": "Donne trois baisers à trois endroits différents de ton choix.",
+        "derja": "A3ti tletha bousat fi tletha blayes t5tarhom."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L2-C08",
+      "level": 2,
+      "type": "challenge",
+      "text": {
+        "fr": "Lis le dernier message de ton téléphone avec la voix la plus sensuelle possible.",
+        "derja": "A9ra e5er message fi telifounek b a7la sout sensuel tnajjem."
+      },
+      "is_active": true
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "cards": [
+    {
+      "id": "L5-Q01",
+      "level": 5,
+      "type": "question",
+      "text": {
+        "fr": "Qu'aimerais-tu qu'on explore ensemble que tu n'as jamais osé proposer ?",
+        "derja": "Chnowa t7eb nektachfouh m3a ba3dhna w 3omrek ma tjarra2t t9tara7ou ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-Q02",
+      "level": 5,
+      "type": "question",
+      "text": {
+        "fr": "Quelle limite est importante pour toi et que je dois toujours respecter ?",
+        "derja": "Anehi el limite el mohemma 3andek elli lazem dima n7tramha ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-Q03",
+      "level": 5,
+      "type": "question",
+      "text": {
+        "fr": "Qu'est-ce qui te fait te sentir vraiment désiré·e ?",
+        "derja": "Chnowa y5allik t7es elli ena nechtehik bel 7a9 ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-Q04",
+      "level": 5,
+      "type": "question",
+      "text": {
+        "fr": "Quelle promesse intime aimerais-tu qu'on se fasse ?",
+        "derja": "Anehou el wa3d el intime elli t7eb na3tiwh l ba3dhna ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-Q05",
+      "level": 5,
+      "type": "question",
+      "text": {
+        "fr": "Qu'est-ce qui rend notre intimité unique ?",
+        "derja": "Chnowa y5alli el intimité mte3na unique ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-Q06",
+      "level": 5,
+      "type": "question",
+      "text": {
+        "fr": "Y a-t-il quelque chose que tu voudrais changer ou essayer dans notre intimité ?",
+        "derja": "Famma 7aja t7eb tbaddelha walla tjarrabha fi el intimité mte3na ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-Q07",
+      "level": 5,
+      "type": "question",
+      "text": {
+        "fr": "Comment aimerais-tu qu'on garde la flamme dans 10 ans ?",
+        "derja": "Kifech t7eb n7aftho 3al chou3la ba3d 10 snin ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-Q08",
+      "level": 5,
+      "type": "question",
+      "text": {
+        "fr": "Quel moment t'a fait réaliser que tu me faisais totalement confiance ?",
+        "derja": "Waqtech 3raft elli tthi9 fiya 100% ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-C01",
+      "level": 5,
+      "type": "challenge",
+      "text": {
+        "fr": "Confiez-vous mutuellement un secret que personne d'autre ne connaît.",
+        "derja": "Kol wa7ed y9oul lel e5er sirr 7atta 7ad ma ya3rfou."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-C02",
+      "level": 5,
+      "type": "challenge",
+      "text": {
+        "fr": "Laisse ton/ta partenaire te guider les yeux fermés pendant 2 minutes.",
+        "derja": "5alli chrikek ywajjhek w 3inik msakrin d9i9tin."
+      },
+      "duration": 120,
+      "is_active": true
+    },
+    {
+      "id": "L5-C03",
+      "level": 5,
+      "type": "challenge",
+      "text": {
+        "fr": "Écrivez ensemble trois envies à réaliser ce mois-ci.",
+        "derja": "Ektbou m3a ba3dhkom tletha rghbat t7a99ouhom ech-chhar hedha."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-C04",
+      "level": 5,
+      "type": "challenge",
+      "text": {
+        "fr": "Offre un massage complet de 5 minutes à ton/ta partenaire.",
+        "derja": "A3mel massage kemel l chrikek 5 d9aye9."
+      },
+      "duration": 300,
+      "is_active": true
+    },
+    {
+      "id": "L5-C05",
+      "level": 5,
+      "type": "challenge",
+      "text": {
+        "fr": "Dis à ton/ta partenaire trois choses que tu désires ce soir.",
+        "derja": "9oul l chrikek tletha 7wayej t7ebhom elléla."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-C06",
+      "level": 5,
+      "type": "challenge",
+      "text": {
+        "fr": "Choisissez ensemble un mot de sécurité pour vos prochaines aventures.",
+        "derja": "A5tarou m3a ba3dhkom kelmet amen lel aventures elli jeyin."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L5-C07",
+      "level": 5,
+      "type": "challenge",
+      "text": {
+        "fr": "Pendant 3 minutes, fais ce que ton/ta partenaire te demande, dans le respect de vos limites.",
+        "derja": "3 d9aye9, a3mel elli y9oulek 3lih chrikek, fi 7doud elli ttafa9tou 3lih."
+      },
+      "duration": 180,
+      "is_active": true
+    },
+    {
+      "id": "L5-C08",
+      "level": 5,
+      "type": "challenge",
+      "text": {
+        "fr": "Terminez par un long baiser et dites-vous ce que cette soirée vous a apporté.",
+        "derja": "Kammlou b bousa twila w 9oulou l ba3dhkom chnowa 3tatkom hal sahria."
+      },
+      "is_active": true
+    }
+  ]
+}

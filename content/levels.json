@@ -1,0 +1,120 @@
+{
+  "_comment": "One entry per level. icon: flame | heart | lips | heart_fire | infinity | drop | hearts. color = level colour, accent = buttons/highlights (optional). dark: true = light text on the level colour. order: random (default) | sequential (cards played in file order). notice: optional warning shown before starting the level.",
+  "levels": [
+    {
+      "level": 1,
+      "icon": "flame",
+      "color": "#F6B98F",
+      "accent": "#B4566E",
+      "dark": false,
+      "name": {
+        "fr": "La Flamme",
+        "derja": "El Chou3la"
+      },
+      "description": {
+        "fr": "Curiosité & Attraction",
+        "derja": "Fodhoul & Jadhbiya"
+      }
+    },
+    {
+      "level": 2,
+      "icon": "heart",
+      "color": "#F49BA9",
+      "accent": "#B03F65",
+      "dark": false,
+      "name": {
+        "fr": "La Tension",
+        "derja": "El Tension"
+      },
+      "description": {
+        "fr": "Flirt & Excitation",
+        "derja": "Flirt & 7mas"
+      }
+    },
+    {
+      "level": 3,
+      "icon": "lips",
+      "color": "#E97891",
+      "accent": "#A8355F",
+      "dark": false,
+      "name": {
+        "fr": "Le Contact",
+        "derja": "El Lamsa"
+      },
+      "description": {
+        "fr": "Toucher & Intimité",
+        "derja": "Lams & Intimité"
+      }
+    },
+    {
+      "level": 4,
+      "icon": "heart_fire",
+      "color": "#C94F78",
+      "accent": "#702C50",
+      "dark": true,
+      "name": {
+        "fr": "Le Désir",
+        "derja": "El Raghba"
+      },
+      "description": {
+        "fr": "Fantasmes & Passion",
+        "derja": "Fantasmes & 7arara"
+      }
+    },
+    {
+      "level": 5,
+      "icon": "infinity",
+      "color": "#702C50",
+      "accent": "#4A1D36",
+      "dark": true,
+      "name": {
+        "fr": "Entre Nous",
+        "derja": "Binatna"
+      },
+      "description": {
+        "fr": "Confiance & Exploration",
+        "derja": "Thi9a & Iktichef"
+      }
+    },
+    {
+      "level": 6,
+      "icon": "drop",
+      "color": "#5E1A3A",
+      "accent": "#9C2E5A",
+      "dark": true,
+      "order": "sequential",
+      "name": {
+        "fr": "Le Goût",
+        "en": "Taste"
+      },
+      "description": {
+        "fr": "Oral & Sensations",
+        "en": "Oral & Sensations"
+      },
+      "notice": {
+        "fr": "Niveau explicite, réservé aux adultes consentants. Les cartes se suivent dans l'ordre : les questions d'abord, puis les défis. Chaque carte peut être passée, et chacun·e peut arrêter à tout moment.",
+        "en": "Explicit level, for consenting adults only. Cards follow in order: questions first, then challenges. Any card can be skipped and either of you can stop at any time."
+      }
+    },
+    {
+      "level": 7,
+      "icon": "hearts",
+      "color": "#3D1029",
+      "accent": "#7E2752",
+      "dark": true,
+      "order": "sequential",
+      "name": {
+        "fr": "Plus Près",
+        "en": "Closer"
+      },
+      "description": {
+        "fr": "Union & Complicité",
+        "en": "Union & Closeness"
+      },
+      "notice": {
+        "fr": "Niveau explicite, réservé aux adultes consentants. Les questions viennent d'abord : contraception, dépistage et signaux pour ralentir ou arrêter. Gardez un préservatif, du lubrifiant, de l'eau et une serviette à portée de main.",
+        "en": "Explicit level, for consenting adults only. Questions come first: contraception, testing, and signals to slow down or stop. Keep a condom, lube, water and a towel within reach."
+      }
+    }
+  ]
+}

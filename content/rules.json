@@ -1,0 +1,35 @@
+{
+  "_comment": "Content of the 'Rules & consent' screen. Add/remove sections and bullets freely.",
+  "sections": [
+    {
+      "title": { "fr": "Comment jouer", "derja": "Kifech nel3bou" },
+      "icon": "cards",
+      "bullets": [
+        { "fr": "Choisissez un niveau et piochez une carte.", "derja": "Ikhtarou niveau w ochdou carta." },
+        { "fr": "Question : répondez à voix haute, chacun votre tour.", "derja": "Sou2el : jewbou b sout 3ali, kol wa7ed fi dawrou." },
+        { "fr": "Défi : réalisez-le ensemble, avec ou sans chrono.", "derja": "Ta7adi : a3mlouh m3a ba3dhkom, b chrono walla bla." },
+        { "fr": "Quand toutes les cartes du niveau sont jouées, vous décidez ensemble de continuer.", "derja": "Ki tkammlou el cartes lkol, tqarrou m3a ba3dhkom ken tkammlou." }
+      ]
+    },
+    {
+      "title": { "fr": "Petits conseils", "derja": "Nasa2e7 sghar" },
+      "icon": "tips",
+      "bullets": [
+        { "fr": "Avancez à votre rythme.", "derja": "Imchiw 3la ra7etkom." },
+        { "fr": "Dites oui seulement si vous en avez envie.", "derja": "9oulou ey ken ki tkounou t7ebbou bel 7a9." },
+        { "fr": "Vous pouvez passer une carte ou arrêter à tout moment, sans justification.", "derja": "Tnajjmou tfoutou carta walla twa99fou wa9t elli t7ebbou, bla ma tbarrou." },
+        { "fr": "L'important, c'est de vous amuser.", "derja": "El mohem tetfarhdou." }
+      ]
+    },
+    {
+      "title": { "fr": "Consentement", "derja": "Consentement" },
+      "icon": "consent",
+      "bullets": [
+        { "fr": "Un « non » ou une hésitation se respecte toujours, immédiatement.", "derja": "« Le » walla taraddod yet7taram dima, w direct." },
+        { "fr": "Un accord donné peut être retiré à tout moment.", "derja": "El mwef9a tnajjem titna77a fi ay wa9t." },
+        { "fr": "Parlez de vos limites avant de monter de niveau.", "derja": "A7kiw 3la 7doudkom 9bal ma tetla3ou niveau." },
+        { "fr": "Ce jeu est réservé aux adultes consentants.", "derja": "El lo3ba hedhi lel kbar elli mwef9in barka." }
+      ]
+    }
+  ]
+}

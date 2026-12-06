@@ -1,0 +1,435 @@
+{
+  "_comment": "Level 7: played in file order (levels.json: \"order\": \"sequential\"). 'en' = original text, kept for translators (not shown in the app). Derja translation to do.",
+  "cards": [
+    {
+      "id": "L7-Q01",
+      "level": 7,
+      "type": "question",
+      "text": {
+        "fr": "Quel est votre plan de contraception, et qui s'occupe de quoi ? Dites-le à voix haute pour que ce soit clair pour vous deux.",
+        "en": "What's your contraception plan, and who's responsible for what? Name it out loud so you both know."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-Q02",
+      "level": 7,
+      "type": "question",
+      "text": {
+        "fr": "À quand remonte le dernier dépistage de chacun·e, et y a-t-il quelque chose dont vous voulez parler ? Ou dites « on vérifie ensemble ».",
+        "en": "When were you each last tested, and is there anything you want to raise? Or say \"let's check together.\""
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-Q03",
+      "level": 7,
+      "type": "question",
+      "text": {
+        "fr": "Qu'est-ce que tu préfères qu'on te demande avant tout : « prêt·e ? », « tu en as envie ? », ou juste un regard et un hochement de tête ?",
+        "en": "Which do you prefer to be asked before anything else: \"ready?\", \"want to?\", or just a look and a nod?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-Q04",
+      "level": 7,
+      "type": "question",
+      "text": {
+        "fr": "Quelle position te semble la plus confortable pour un premier essai : toi au-dessus, moi au-dessus, côte à côte, ou par derrière ? Ou « je ne sais pas encore ».",
+        "en": "Which position sounds most comfortable for a first try — you on top, them on top, side by side, or from behind? Or I don't know yet."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-Q05",
+      "level": 7,
+      "type": "question",
+      "text": {
+        "fr": "Tu veux que j'y aille doucement en vérifiant que tout va bien, ou que je continue tant que tu ne dis rien ?",
+        "en": "Do you want me to go slowly and check in, or to keep going unless you say otherwise?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-Q06",
+      "level": 7,
+      "type": "question",
+      "text": {
+        "fr": "Combien de regards aimes-tu pendant : beaucoup, un peu, ou les yeux fermés ? Ou « je ne sais pas encore ».",
+        "en": "How much eye contact do you like during? A lot, some, or eyes closed? Or I don't know yet."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-Q07",
+      "level": 7,
+      "type": "question",
+      "text": {
+        "fr": "Quel est ton signal pour « ralentis » et pour « stop » : un mot, une pression de la main, ou le dire simplement ?",
+        "en": "What's your signal for \"slow down\" and for \"stop\" — a word, a squeeze, or saying it plainly?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-Q08",
+      "level": 7,
+      "type": "question",
+      "text": {
+        "fr": "Tu préfères jouir ensemble, l'un·e après l'autre, ou ne pas s'en soucier ?",
+        "en": "Do you want to finish together, one at a time, or not worry about it?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-Q09",
+      "level": 7,
+      "type": "question",
+      "text": {
+        "fr": "De quoi as-tu envie juste après : être pris·e dans les bras, parler, qu'on te nettoie, ou le calme et l'immobilité ? Ou « je ne sais pas encore ».",
+        "en": "What do you want straight afterwards: to be held, to talk, to be cleaned up, or quiet and still? Or I don't know yet."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-Q10",
+      "level": 7,
+      "type": "question",
+      "text": {
+        "fr": "Quelle chose aimerais-tu essayer dans le mois qui vient, même une seule fois ? Par exemple : une nouvelle position, le sexe au réveil, une nuit à l'hôtel, être réveillé·e, un jouet.",
+        "en": "What's one thing you'd like to try in the next month, even if it's just once? Examples: a new position, morning sex, a hotel, being woken up, a toy."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-C01",
+      "level": 7,
+      "type": "challenge",
+      "title": {
+        "fr": "Jusqu'au bord",
+        "en": "Grind to the Edge"
+      },
+      "text": {
+        "fr": "En sous-vêtements, frottez-vous l'un·e contre l'autre jusqu'à ce que ce soit presque trop, puis arrêtez.",
+        "en": "Underwear on, grind against each other until it's almost too much, then stop."
+      },
+      "estimate": 4,
+      "details": {
+        "time": {
+          "fr": "Jusqu'à ce que l'un·e de vous dise stop, puis trente secondes d'immobilité.",
+          "en": "Until either of you says stop, then thirty seconds of stillness."
+        },
+        "roles": {
+          "fr": "Changez chaque minute de qui donne le rythme.",
+          "en": "Alternate who sets the pace every minute."
+        },
+        "guidance": {
+          "fr": "Lent et appuyé. Garde ta bouche dans son cou.",
+          "en": "Slow and heavy. Keep your mouth on their neck."
+        },
+        "consent": {
+          "fr": "Les sous-vêtements restent. S'arrêter fait partie du jeu.",
+          "en": "Underwear stays on. Stopping is part of it."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-C02",
+      "level": 7,
+      "type": "challenge",
+      "title": {
+        "fr": "Le préservatif, ensemble",
+        "en": "Condom, Together"
+      },
+      "text": {
+        "fr": "Prenez un préservatif et mettez-le ensemble : l'un·e ouvre l'emballage, l'autre le déroule.",
+        "en": "Get a condom and put it on them together — one of you opens it, the other rolls it down."
+      },
+      "estimate": 2,
+      "details": {
+        "time": {
+          "fr": "Pas de chrono. Faites-le bien.",
+          "en": "No timer. Do it properly."
+        },
+        "roles": {
+          "fr": "L'un·e ouvre, l'autre déroule. Échangez la prochaine fois.",
+          "en": "One opens, one rolls. Swap next time."
+        },
+        "guidance": {
+          "fr": "Pince le réservoir. Déroule jusqu'en bas. Vérifie le sens avant qu'il touche la peau.",
+          "en": "Pinch the tip. Roll all the way down. Check the direction before it touches skin."
+        },
+        "consent": {
+          "fr": "Dites-le maintenant si le latex pose problème.",
+          "en": "Say now if latex is a problem."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-C03",
+      "level": 7,
+      "type": "challenge",
+      "title": {
+        "fr": "Entrée lente",
+        "en": "Slow Entry"
+      },
+      "text": {
+        "fr": "Entre lentement, fais une pause à mi-chemin et reste immobile dix secondes avant de bouger.",
+        "en": "Enter slowly, pausing halfway, and stay still for ten seconds before moving."
+      },
+      "duration": 120,
+      "details": {
+        "time": {
+          "fr": "La pause, c'est la carte. Puis deux minutes de mouvements lents (chrono).",
+          "en": "The pause is the card. Then slow movement for two minutes."
+        },
+        "roles": {
+          "fr": "Ton/ta partenaire guide avec une main sur ta hanche. Puis échangez si vous inversez.",
+          "en": "They guide with a hand on your hip. Then swap if you switch."
+        },
+        "guidance": {
+          "fr": "Front contre front, respirez tous les deux. Pendant la pause, demande « ça va ? » à voix haute.",
+          "en": "Foreheads together, both breathing. Ask \"okay?\" at the pause, out loud."
+        },
+        "consent": {
+          "fr": "Arrêtez-vous à la pause si c'est trop.",
+          "en": "Stop at the pause if it's too much."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-C04",
+      "level": 7,
+      "type": "challenge",
+      "title": {
+        "fr": "À la carte",
+        "en": "From the Menu"
+      },
+      "text": {
+        "fr": "Ton/ta partenaire choisit une position : sur le dos, au-dessus, côte à côte ou par derrière. Faites-le comme ça.",
+        "en": "They choose one position from: on their back, on top, side by side, or from behind. Do it that way."
+      },
+      "duration": 180,
+      "details": {
+        "time": {
+          "fr": "Trois minutes, puis le verdict.",
+          "en": "Three minutes, then a verdict."
+        },
+        "roles": {
+          "fr": "Il/elle choisit et mène la première minute. Tu mènes la suivante.",
+          "en": "They choose and lead the first minute. You lead the next."
+        },
+        "guidance": {
+          "fr": "Installez-vous bien avant de bouger — un coussin sous les hanches si besoin. Ajustez jusqu'à être à l'aise.",
+          "en": "Get properly settled before moving — pillows under hips if needed. Adjust until comfortable."
+        },
+        "consent": {
+          "fr": "Changez de position à tout moment, sans explication.",
+          "en": "Change position at any point, no explanation."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-C05",
+      "level": 7,
+      "type": "challenge",
+      "title": {
+        "fr": "Les yeux dans les yeux",
+        "en": "Eye Contact"
+      },
+      "text": {
+        "fr": "Une minute entière au même rythme, les yeux ouverts, plongés dans ceux de l'autre.",
+        "en": "One full minute of the same rhythm with eyes open and locked."
+      },
+      "duration": 60,
+      "details": {
+        "time": {
+          "fr": "60 secondes, chronométrées.",
+          "en": "60 seconds, timed."
+        },
+        "roles": {
+          "fr": "Les deux en même temps.",
+          "en": "Both at once."
+        },
+        "guidance": {
+          "fr": "Ne change pas de rythme. Si l'un·e détourne le regard, revenez-y.",
+          "en": "Don't change pace. If one of you looks away, look back."
+        },
+        "consent": {
+          "fr": "Le fou rire est permis. Fermer les yeux au deuxième essai aussi.",
+          "en": "Laughing is allowed. So is closing your eyes on the second try."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-C06",
+      "level": 7,
+      "type": "challenge",
+      "title": {
+        "fr": "La pause",
+        "en": "The Pause"
+      },
+      "text": {
+        "fr": "Arrêtez-vous complètement en plein milieu, restez l'un·e dans l'autre et ne bougez plus pendant que vous parlez trente secondes.",
+        "en": "Stop completely mid-way, stay inside, and hold still while you talk for thirty seconds."
+      },
+      "duration": 30,
+      "details": {
+        "time": {
+          "fr": "30 secondes immobiles, puis reprenez.",
+          "en": "30 seconds still, then resume."
+        },
+        "roles": {
+          "fr": "Tu poses la première question. Ton/ta partenaire la prochaine fois.",
+          "en": "You ask first. They ask next time."
+        },
+        "guidance": {
+          "fr": "Pose une question et réponds à une question. Garde tes mains en mouvement.",
+          "en": "Ask one question and answer one. Keep your hands moving."
+        },
+        "consent": {
+          "fr": "Reprenez lentement, pas à pleine vitesse.",
+          "en": "Resume slowly, not at speed."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-C07",
+      "level": 7,
+      "type": "challenge",
+      "title": {
+        "fr": "À son rythme",
+        "en": "They Set It"
+      },
+      "text": {
+        "fr": "Ton/ta partenaire prend complètement le contrôle — mains sur tes hanches, il/elle règle le rythme et la profondeur — pendant deux minutes.",
+        "en": "They take over completely — hands on your hips, setting the pace and depth — for two minutes."
+      },
+      "duration": 120,
+      "details": {
+        "time": {
+          "fr": "Deux minutes, chronométrées.",
+          "en": "Two minutes, timed."
+        },
+        "roles": {
+          "fr": "Il/elle mène. Puis tu mènes pendant deux minutes.",
+          "en": "They lead. Then you lead for two minutes."
+        },
+        "guidance": {
+          "fr": "Ne lutte pas contre son rythme. Suis-le exactement.",
+          "en": "Don't fight their rhythm. Follow it exactly."
+        },
+        "consent": {
+          "fr": "Il/elle peut ralentir jusqu'à s'arrêter quand il/elle veut.",
+          "en": "They can slow to a stop whenever they want."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-C08",
+      "level": 7,
+      "type": "challenge",
+      "title": {
+        "fr": "Finir comme tu veux",
+        "en": "Finish How You Want"
+      },
+      "text": {
+        "fr": "Celui ou celle qui est le plus près du but dit à voix haute comment il/elle veut jouir, et l'autre le fait.",
+        "en": "Whoever is closest says out loud how they want to finish, and you do that."
+      },
+      "estimate": 8,
+      "details": {
+        "time": {
+          "fr": "Jusqu'à ce qu'il/elle jouisse.",
+          "en": "Until they finish."
+        },
+        "roles": {
+          "fr": "L'un·e le dit, l'autre s'exécute. Échangez au prochain tour.",
+          "en": "One names it, the other delivers. Swap next round."
+        },
+        "guidance": {
+          "fr": "Dis-le simplement — à l'intérieur, sur le corps, dans une position précise, avec la main, dans la bouche.",
+          "en": "Say it plainly — inside, on, in a position, with a hand, in the mouth."
+        },
+        "consent": {
+          "fr": "Tout ce qui est demandé peut être renégocié une fois.",
+          "en": "Anything named is negotiable once."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-C09",
+      "level": 7,
+      "type": "challenge",
+      "title": {
+        "fr": "Cinq minutes de tendresse",
+        "en": "Aftercare, Five Minutes"
+      },
+      "text": {
+        "fr": "Restez collé·es — dans les bras, sous une couverture — et ne faites rien d'autre pendant cinq minutes.",
+        "en": "Stay close — held, under a blanket — and do nothing else for five minutes."
+      },
+      "duration": 300,
+      "details": {
+        "time": {
+          "fr": "Cinq minutes, chronométrées, sans téléphone (à part le chrono).",
+          "en": "Five minutes, timed, no phones."
+        },
+        "roles": {
+          "fr": "Les deux. Celui ou celle qui a joui en dernier est pris·e dans les bras en premier.",
+          "en": "Both. Whoever finished last gets held first."
+        },
+        "guidance": {
+          "fr": "Un bras autour de lui/d'elle, une main immobile. Dis une chose que tu as aimée, puis laissez venir le silence.",
+          "en": "One arm around them, one hand still. Say one thing you liked, then let it be quiet."
+        },
+        "consent": {
+          "fr": "De l'eau et une serviette à portée de main avant de commencer.",
+          "en": "Water and a towel within reach before you start."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L7-C10",
+      "level": 7,
+      "type": "challenge",
+      "title": {
+        "fr": "La revanche",
+        "en": "The Rematch"
+      },
+      "text": {
+        "fr": "Allongé·es ensemble, planifiez la prochaine fois à voix haute : quand, où, et une envie pour chacun·e.",
+        "en": "Lie together and plan the next time out loud: when, where, and one thing each of you wants in it."
+      },
+      "estimate": 5,
+      "details": {
+        "time": {
+          "fr": "Jusqu'à ce que vous ayez une date et une envie chacun·e.",
+          "en": "Until you both have a date and one item each."
+        },
+        "roles": {
+          "fr": "Les deux, une envie chacun·e, à tour de rôle.",
+          "en": "Both, one item each, equal turns."
+        },
+        "guidance": {
+          "fr": "Notez-le si vous risquez d'oublier. Soyez assez précis·es pour pouvoir vous y tenir.",
+          "en": "Write it down if you'll forget. Be specific enough to hold each other to it."
+        },
+        "consent": {
+          "fr": "Rien de ce qui est prévu ce soir n'engage — tout peut être renégocié.",
+          "en": "Nothing planned tonight is binding — renegotiate any time."
+        }
+      },
+      "is_active": true
+    }
+  ]
+}

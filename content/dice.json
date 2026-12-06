@@ -1,0 +1,1063 @@
+{
+  "_comment": "Spicy dice. Each face: category (id from 'categories'), difficulty 1-3, texts. 'en' = original text for translators (not shown). Derja translation to do.",
+  "unlockAfterLevel": 5,
+  "rerollsPerPlayerPerNight": 1,
+  "downgradeSeconds": 60,
+  "defaultMaxDifficulty": 1,
+  "name": {
+    "fr": "Dés coquins",
+    "en": "Spicy Dice"
+  },
+  "tagline": {
+    "fr": "Quand l'inspiration manque, laissez le hasard vous guider.",
+    "en": "When inspiration runs short, let chance guide you."
+  },
+  "notice": {
+    "fr": "Contenu explicite, réservé aux adultes consentants. Les faces « Ensemble » supposent que la contraception est réglée. Chaque face peut être refusée ou adoucie.",
+    "en": "Explicit content, for consenting adults only. 'Together' faces assume contraception is settled. Any face can be refused or downgraded."
+  },
+  "rules": [
+    {
+      "fr": "Une seule relance chacun·e par soirée.",
+      "en": "One re-roll each per night."
+    },
+    {
+      "fr": "N'importe quelle face peut être adoucie en « on essaie juste une minute ».",
+      "en": "Any face can be downgraded to \"just try it for a minute.\""
+    },
+    {
+      "fr": "Lubrifiant, serviette et élastique à cheveux restent à portée de main.",
+      "en": "Lube, a towel and a hair tie stay within reach."
+    },
+    {
+      "fr": "Celui ou celle qui reçoit donne son avis à voix haute : deviner, c'est comme ça que les mauvaises techniques survivent.",
+      "en": "The person receiving gives feedback out loud, because guessing is how bad technique survives."
+    },
+    {
+      "fr": "Les faces « Ensemble » supposent que la contraception est réglée.",
+      "en": "\"Together\" faces assume contraception is settled."
+    },
+    {
+      "fr": "Difficulté de 1 à 3 : commencez par les 1 si l'un·e de vous hésite, et ne passez aux 3 que lorsque les 1 sont faciles.",
+      "en": "Difficulty is rated 1–3 — start at 1s if either of you is unsure, and only take 3s once 1s feel easy."
+    }
+  ],
+  "categories": [
+    {
+      "id": "she",
+      "color": "#E97891",
+      "name": {
+        "fr": "Elle donne",
+        "en": "She gives"
+      }
+    },
+    {
+      "id": "he",
+      "color": "#8E3B6E",
+      "name": {
+        "fr": "Il donne",
+        "en": "He gives"
+      }
+    },
+    {
+      "id": "together",
+      "color": "#C98B3E",
+      "name": {
+        "fr": "Ensemble",
+        "en": "Together"
+      }
+    }
+  ],
+  "faces": [
+    {
+      "face": 1,
+      "category": "she",
+      "difficulty": 1,
+      "title": {
+        "fr": "La Taquinerie",
+        "en": "The Tease"
+      },
+      "bestFor": {
+        "fr": "faire durer, prendre confiance",
+        "en": "drawing it out, building confidence"
+      },
+      "setup": {
+        "fr": "Il s'assoit ou s'allonge. Elle n'utilise que sa langue — pas de mains, sans le prendre en bouche.",
+        "en": "He sits or lies back. She uses tongue only — no hands, no taking him in."
+      },
+      "how": {
+        "fr": "De longs coups de langue lents de la base jusqu'au bout, puis de petits cercles serrés du bout de la langue sur le rebord et le dessous. Recommencer sans jamais le prendre entièrement en bouche.",
+        "en": "Long slow licks from base to tip, then tight circles with the tongue tip on the ridge and the underside. Repeat without a full mouthful."
+      },
+      "tips": {
+        "fr": "La zone juste sous le gland est la plus sensible — passez-y le plus de temps. Léger et lent. Laissez-le s'impatienter : c'est le but. Quand il en demande plus, accordez-lui cinq secondes, puis revenez à la taquinerie.",
+        "en": "The spot just under the head is the most sensitive — spend most of the time there. Light and slow. Let him get frustrated; that's the point. When he asks for more, give it five seconds, then go back to teasing."
+      },
+      "avoid": {
+        "fr": "Le prendre en bouche tout de suite. Trop de pression avec la langue.",
+        "en": "Going straight to a mouthful. Too much tongue pressure."
+      },
+      "say": {
+        "fr": "« Supplie-moi et j'arrête de te faire languir. »",
+        "en": "\"Beg for it and I'll stop teasing.\""
+      }
+    },
+    {
+      "face": 2,
+      "category": "she",
+      "difficulty": 1,
+      "title": {
+        "fr": "Le Tire-bouchon",
+        "en": "The Corkscrew"
+      },
+      "bestFor": {
+        "fr": "avec la main seulement, apprendre le bon dosage",
+        "en": "hand-only, learning pressure"
+      },
+      "setup": {
+        "fr": "N'importe quelle position avec les deux mains libres — assise à côté de lui, allongée contre lui, ou derrière lui.",
+        "en": "Any position with both hands free — sitting beside him, lying next to him, or from behind."
+      },
+      "how": {
+        "fr": "Du lubrifiant. Prise souple, la main tourne dans le même sens à chaque montée, puis redescend tout droit.",
+        "en": "Lube. Loose grip, twist the hand in one direction on every upstroke, straight back down."
+      },
+      "tips": {
+        "fr": "Souple vaut mieux que serré : la plupart des gens serrent bien trop fort. C'est la répétition de la torsion qui fonctionne, pas la variété. Commencez lentement et n'accélérez que si on vous le demande. L'autre main sur sa cuisse ou son ventre.",
+        "en": "Loose beats tight; most people grip far harder than necessary. The repetition of the twist is what works, not variety. Start slow and only speed up when asked. Other hand on his thigh or stomach."
+      },
+      "avoid": {
+        "fr": "Changer de sens au hasard. Une poigne de fer.",
+        "en": "Random changes of direction. A death grip."
+      },
+      "say": {
+        "fr": "« Plus vite ou plus lentement ? »",
+        "en": "\"Faster or slower?\""
+      }
+    },
+    {
+      "face": 3,
+      "category": "she",
+      "difficulty": 1,
+      "title": {
+        "fr": "Sous la table",
+        "en": "Under the Table"
+      },
+      "bestFor": {
+        "fr": "taquiner, un dîner vite oublié",
+        "en": "teasing, a dinner that gets abandoned"
+      },
+      "setup": {
+        "fr": "Il est assis à table. Elle s'assoit à côté de lui, ou se glisse de sa chaise pour s'agenouiller entre ses genoux.",
+        "en": "He sits at a table. She sits beside him, or slides off her chair to kneel between his knees."
+      },
+      "how": {
+        "fr": "Le déboutonner, le sortir, le caresser d'une main, lentement. Sans prévenir — commencez, c'est tout.",
+        "en": "Unbutton him, take him out, work with one hand, slow. No announcement — just start."
+      },
+      "tips": {
+        "fr": "Tout repose sur la discrétion : gardez des gestes petits et réguliers. Penchez-vous et parlez de choses banales. Un coussin sous ses genoux si elle est agenouillée. Il va perdre le fil de la conversation ; laissez-le faire.",
+        "en": "This one is about the concealment, so keep strokes small and steady. Lean in and talk about something ordinary. A cushion under her knees if she's kneeling. He'll lose the thread of the conversation; let him."
+      },
+      "avoid": {
+        "fr": "Des mouvements rapides qui le trahissent tout de suite, si vous voulez que ça dure.",
+        "en": "Fast strokes that make him obvious immediately, if you want the tease to last."
+      },
+      "say": {
+        "fr": "« Continue de parler. Ne t'arrête pas. »",
+        "en": "\"Keep talking. Don't stop.\""
+      }
+    },
+    {
+      "face": 4,
+      "category": "she",
+      "difficulty": 1,
+      "title": {
+        "fr": "La Chaise",
+        "en": "The Chair"
+      },
+      "bestFor": {
+        "fr": "ses mains libres, la bonne hauteur",
+        "en": "his hands free, good height"
+      },
+      "setup": {
+        "fr": "Il s'assoit tout au bord d'une chaise, jambes écartées. Elle s'agenouille entre ses genoux sur un coussin.",
+        "en": "He sits well forward on a dining chair, legs apart. She kneels between his knees on a cushion."
+      },
+      "how": {
+        "fr": "La bouche et une main, en commençant lentement. Les mains de lui restent libres pour ses cheveux et ses épaules.",
+        "en": "Mouth and one hand, slow start. His hands free for her hair and shoulders."
+      },
+      "tips": {
+        "fr": "La chaise lui permet de regarder et de l'atteindre facilement. Elle peut poser ses avant-bras sur ses cuisses pour soulager son dos. Qu'il avance ses hanches jusqu'au bord de l'assise. Le regard échangé depuis cette position est redoutable — profitez-en.",
+        "en": "The chair lets him watch and reach her easily. She can rest her forearms on his thighs to save her back. Have him tilt his hips to the edge of the seat. Eye contact from here is devastating — use it."
+      },
+      "avoid": {
+        "fr": "Une chaise bancale. Ses hanches qui glissent vers l'arrière.",
+        "en": "A chair that rocks. His hips sliding back."
+      },
+      "say": {
+        "fr": "« Guide-moi où tu veux. »",
+        "en": "\"Pull me where you want me.\""
+      }
+    },
+    {
+      "face": 5,
+      "category": "she",
+      "difficulty": 2,
+      "title": {
+        "fr": "La Fellation à deux mains",
+        "en": "The Two-Handed Blow Job"
+      },
+      "bestFor": {
+        "fr": "des sensations plus pleines, une prise plus ferme",
+        "en": "fuller sensation, a firmer grip"
+      },
+      "setup": {
+        "fr": "À genoux ou assise. Les deux mains sur la verge, la bouche sur le gland.",
+        "en": "Kneeling or sitting position. Both hands on the shaft, mouth at the head."
+      },
+      "how": {
+        "fr": "Les mains superposées ou entrelacées tournent en sens opposés à la montée, la bouche travaille le bout en rythme.",
+        "en": "Hands stacked or interlocked, twisting in opposite directions on the upstroke, mouth working the tip in time."
+      },
+      "tips": {
+        "fr": "Les mains sur la verge, la bouche sur le gland : toute la technique est dans cette répartition. De la salive ou du lubrifiant sur les mains. Torsion en montant, tout droit en descendant. Ne serrez pas au point que la bouche devienne décorative.",
+        "en": "Hands on the shaft, mouth on the head — that division is the whole technique. Saliva or lube on the hands. Twist up, straight down. Don't squeeze so hard the mouth becomes decorative."
+      },
+      "avoid": {
+        "fr": "Des mains désynchronisées de la bouche.",
+        "en": "Hands out of sync with the mouth."
+      },
+      "say": {
+        "fr": "« Dis-moi si mes mains serrent trop. »",
+        "en": "\"Tell me if the hands are too tight.\""
+      }
+    },
+    {
+      "face": 6,
+      "category": "she",
+      "difficulty": 2,
+      "title": {
+        "fr": "Entre les seins (« espagnole »)",
+        "en": "The Tit Job (Russian)"
+      },
+      "bestFor": {
+        "fr": "une pause pour la bouche et les mains",
+        "en": "a break from mouths and hands"
+      },
+      "setup": {
+        "fr": "Il est allongé sur le dos ou assis contre la tête de lit. Elle s'agenouille au-dessus de ses hanches, se penche en avant et l'enserre entre ses seins.",
+        "en": "He lies on his back or sits against the headboard. She kneels over his hips, leans forward, presses her breasts around him."
+      },
+      "how": {
+        "fr": "Du lubrifiant entre les seins d'abord. Elle les presse l'un contre l'autre des deux mains et monte et descend ; le bout passe dans sa bouche en haut de chaque mouvement.",
+        "en": "Lube between the breasts first. She squeezes them together with both hands and moves up and down; the tip goes into her mouth at the top of each stroke."
+      },
+      "tips": {
+        "fr": "Le lubrifiant n'est pas facultatif : le frottement de la peau est bien réel. Il peut bouger doucement, mais c'est elle qui fixe l'amplitude. Presser les seins de l'extérieur resserre le passage. C'est la bouche qui en fait plus qu'une curiosité.",
+        "en": "Lube is not optional here — skin friction is real. He can thrust gently but she sets the depth. Pushing her breasts together from the outside tightens the channel. The mouth is what makes it more than a novelty."
+      },
+      "avoid": {
+        "fr": "La peau sèche. Des mouvements assez forts pour lui faire perdre sa prise.",
+        "en": "Dry skin. Thrusting hard enough to break the grip."
+      },
+      "say": {
+        "fr": "« Dis-moi quand tu veux ma bouche à la place. »",
+        "en": "\"Tell me when you want my mouth instead.\""
+      }
+    },
+    {
+      "face": 7,
+      "category": "she",
+      "difficulty": 2,
+      "title": {
+        "fr": "Avec les pieds",
+        "en": "The Foot Job"
+      },
+      "bestFor": {
+        "fr": "la nouveauté, quand mâchoires et poignets fatiguent",
+        "en": "novelty, tired jaws and wrists"
+      },
+      "setup": {
+        "fr": "Il est adossé sur le canapé ou le lit. Elle s'assoit face à lui, ou s'allonge les pieds sur ses genoux.",
+        "en": "He sits back on the sofa or bed. She sits facing him, or lies back with her feet in his lap."
+      },
+      "how": {
+        "fr": "Du lubrifiant sur la plante des pieds. Un pied sur la verge, l'autre sur le bout, des mouvements lents et opposés. Les orteils saisissent et pressent à la base.",
+        "en": "Lube the soles. One foot on the shaft, one on the tip, slow opposing strokes. Toes grip and squeeze at the base."
+      },
+      "tips": {
+        "fr": "Lubrifiez généreusement et remettez-en. Pointez les orteils pour la prise, fléchissez le pied pour une surface plus plate. De longs mouvements lents valent mieux que de petits rapides. Il peut lui tenir les chevilles pour guider.",
+        "en": "Lube generously and reapply. Point the toes for grip, flex for a flatter surface. Long slow strokes beat fast small ones. He can hold her ankles to guide."
+      },
+      "avoid": {
+        "fr": "Les pieds froids. Une partenaire chatouilleuse qui essaie de ne pas bouger.",
+        "en": "Cold feet. A ticklish partner trying to stay still."
+      },
+      "say": {
+        "fr": "« Guide mes chevilles si tu veux autrement. »",
+        "en": "\"Guide my ankles if you want it different.\""
+      }
+    },
+    {
+      "face": 8,
+      "category": "she",
+      "difficulty": 2,
+      "title": {
+        "fr": "En travers des genoux",
+        "en": "Across the Lap"
+      },
+      "bestFor": {
+        "fr": "la proximité, une sensation d'abandon",
+        "en": "closeness, a receptive feel"
+      },
+      "setup": {
+        "fr": "Il est assis, jambes serrées. Elle s'allonge en travers de ses genoux, la tête vers ses genoux, la poitrine sur un coussin.",
+        "en": "He sits with legs together. She lies across his lap, head at his knees, chest on a cushion."
+      },
+      "how": {
+        "fr": "La tête tournée sur le côté, il entre dans sa bouche par le dessus. Les mains d'elle sont libres pour tenir la base.",
+        "en": "Head turned to the side, he enters her mouth from above. Her hands free to hold the base."
+      },
+      "tips": {
+        "fr": "Le coussin sous sa poitrine est indispensable. Il lui tient la tête doucement mais la laisse décider de la profondeur. L'angle est profond — commencez en surface. Elle peut serrer sa cuisse pour faire signe.",
+        "en": "The cushion under her chest is essential. He holds her head gently but lets her set depth. The angle is deep — start shallow. She can squeeze his thigh to signal."
+      },
+      "avoid": {
+        "fr": "Une nuque non soutenue. Aller tout de suite au plus profond.",
+        "en": "An unsupported neck. Going straight to full depth."
+      },
+      "say": {
+        "fr": "« Tiens ma tête, ne pousse pas. »",
+        "en": "\"Hold my head, don't push.\""
+      }
+    },
+    {
+      "face": 9,
+      "category": "she",
+      "difficulty": 2,
+      "title": {
+        "fr": "La Douche",
+        "en": "The Shower"
+      },
+      "bestFor": {
+        "fr": "spontané, le matin ou après le sport",
+        "en": "spontaneous, morning or post-gym"
+      },
+      "setup": {
+        "fr": "Il est debout, dos au mur, sous l'eau chaude. Elle est à genoux ou accroupie.",
+        "en": "He stands with his back to the wall under warm water. She kneels or crouches."
+      },
+      "how": {
+        "fr": "La main et la bouche ensemble, l'eau coulant sur vous deux.",
+        "en": "Hand and mouth together, water running over both."
+      },
+      "tips": {
+        "fr": "L'eau emporte vite la salive : utilisez davantage la main et remouillez sans cesse. Gardez son visage hors du jet. Une serviette pliée sous ses genoux. Le mur lui donne un appui.",
+        "en": "Water washes saliva away fast — use the hand more and re-wet constantly. Keep her face out of the direct stream. A folded towel under her knees. The wall gives him something to brace against."
+      },
+      "avoid": {
+        "fr": "L'eau trop chaude. Un sol glissant sans tapis.",
+        "en": "Too-hot water. A slippery floor with no mat."
+      },
+      "say": {
+        "fr": "« Enlève l'eau de mon visage. »",
+        "en": "\"Turn the water off my face.\""
+      }
+    },
+    {
+      "face": 10,
+      "category": "she",
+      "difficulty": 2,
+      "title": {
+        "fr": "Marche-arrêt",
+        "en": "The Start-Stop"
+      },
+      "bestFor": {
+        "fr": "prolonger le moment, faire monter l'intensité",
+        "en": "extending the session, building intensity"
+      },
+      "setup": {
+        "fr": "N'importe laquelle des faces précédentes. Convenez d'abord du signal — deux tapes sur son épaule veulent dire « maintenant ».",
+        "en": "Any of the above. Agree the signal first — two taps on her shoulder means \"now.\""
+      },
+      "how": {
+        "fr": "L'amener tout près, puis s'arrêter net et rester immobile trente secondes. Reprendre lentement. Deux fois, puis le laisser jouir.",
+        "en": "Bring him close, then stop dead and hold still for thirty seconds. Restart slow. Twice, then let him finish."
+      },
+      "tips": {
+        "fr": "Arrêtez-vous plus tôt que ce qui semble nécessaire — la plupart des gens vont trop loin. Gardez une main posée légèrement sur lui pendant la pause pour ne jamais rompre le contact. Parlez pendant la pause pour qu'elle paraisse voulue, pas accidentelle.",
+        "en": "Stop earlier than feels necessary — most people overshoot. Keep one hand lightly on him during the pause so contact never fully breaks. Talk through the pause so it reads as deliberate, not accidental."
+      },
+      "avoid": {
+        "fr": "Attendre qu'il soit trop tard. Reprendre à pleine vitesse.",
+        "en": "Waiting until it's too late. Restarting at full speed."
+      },
+      "say": {
+        "fr": "« Deux tapes quand tu es prêt à recommencer. »",
+        "en": "\"Two taps when you're ready to go again.\""
+      }
+    },
+    {
+      "face": 11,
+      "category": "he",
+      "difficulty": 1,
+      "title": {
+        "fr": "La Langue à plat",
+        "en": "The Flat Tongue"
+      },
+      "bestFor": {
+        "fr": "premiers essais, difficile de se tromper",
+        "en": "first attempts, hard to get wrong"
+      },
+      "setup": {
+        "fr": "Elle est allongée sur le dos, un coussin sous les hanches, jambes ouvertes. Il est allongé entre elles, appuyé sur les coudes.",
+        "en": "She lies on her back, pillow under her hips, legs open. He lies between them, propped on his elbows."
+      },
+      "how": {
+        "fr": "Toute la langue, à plat, de longs coups lents de bas en haut. Pas de pointe, pas de pression, aucune variation pendant les deux premières minutes.",
+        "en": "Whole tongue, flat, long slow licks from bottom to top. No tip, no pressure, no variation for the first two minutes."
+      },
+      "tips": {
+        "fr": "Large et à plat, c'est la technique la plus indulgente qui soit, et elle couvre toute la zone. Gardez-la humide. Même vitesse, même pression, encore et encore. Ne vous concentrez pas sur un point avant qu'elle réagisse.",
+        "en": "Flat and wide is the most forgiving technique there is and covers the whole area. Keep it wet. Same speed, same pressure, over and over. Don't narrow down until she's reacting."
+      },
+      "avoid": {
+        "fr": "Commencer directement avec la pointe. Changer de rythme tous les trois mouvements.",
+        "en": "Going straight to the tip. Changing rhythm every few strokes."
+      },
+      "say": {
+        "fr": "« Dis-moi quand me concentrer. »",
+        "en": "\"Tell me when to narrow in.\""
+      }
+    },
+    {
+      "face": 12,
+      "category": "he",
+      "difficulty": 1,
+      "title": {
+        "fr": "L'Alphabet",
+        "en": "The Alphabet"
+      },
+      "bestFor": {
+        "fr": "trouver le bon endroit, débutants hésitants",
+        "en": "finding the spot, unsure beginners"
+      },
+      "setup": {
+        "fr": "Comme la face 11. Il commence en bas et remonte.",
+        "en": "Same as Face 11. He starts at the bottom and works upward."
+      },
+      "how": {
+        "fr": "Tracer des lettres du bout de la langue sur toute la zone, de A à M. Quand elle réagit, s'arrêter et répéter cette lettre.",
+        "en": "Trace letters with the tongue tip over the whole area, A through M. When she reacts, stop and repeat that letter."
+      },
+      "tips": {
+        "fr": "Une lettre toutes les deux secondes, pas un gribouillage. Ça marche parce que ça impose la variété : elle peut vous dire ce qui fonctionne. Une fois la bonne lettre trouvée, gardez-la — inutile de finir l'alphabet.",
+        "en": "One letter every two seconds, not a scribble. It works because it forces variation, so she can tell you what lands. Once you find the letter, keep it — no need to finish the alphabet."
+      },
+      "avoid": {
+        "fr": "La vitesse. Sauter directement aux lettres du haut.",
+        "en": "Speed. Skipping to the letters near the top."
+      },
+      "say": {
+        "fr": "« Dis “là” et je reste sur cette lettre. »",
+        "en": "\"Say 'there' and I'll stay on that letter.\""
+      }
+    },
+    {
+      "face": 13,
+      "category": "he",
+      "difficulty": 1,
+      "title": {
+        "fr": "Les Cercles qui se resserrent",
+        "en": "The Closing Circles"
+      },
+      "bestFor": {
+        "fr": "faire monter, uniquement à l'extérieur",
+        "en": "building up, external only"
+      },
+      "setup": {
+        "fr": "Elle est allongée. Il est à côté d'elle ou entre ses jambes, deux doigts libres.",
+        "en": "She lies back. He's beside her or between her legs with two fingers free."
+      },
+      "how": {
+        "fr": "Du lubrifiant. Du bout de deux doigts, tracer de larges cercles autour de toute la zone, en les resserrant à chaque passage jusqu'à tourner directement autour du clitoris.",
+        "en": "Lube. Two fingertips drawing wide circles around the whole area, tightening with each pass until they're circling the clitoris directly."
+      },
+      "tips": {
+        "fr": "Commencez plus large que ce qui semble utile — toute la zone est sensible, pas seulement le centre. Trois secondes par cercle, six ou sept passages pour se rapprocher, puis restez. Pression plus légère en vous rapprochant.",
+        "en": "Start wider than feels useful — the whole area is sensitive, not just the centre. Three seconds per circle, six or seven passes to close in, then stay. Lighter pressure as you close."
+      },
+      "avoid": {
+        "fr": "Commencer petit et serré. Les doigts secs.",
+        "en": "Starting tight and small. Dry fingers."
+      },
+      "say": {
+        "fr": "« Plus lentement, et dis-moi quand c'est le bon endroit. »",
+        "en": "\"Slower, and tell me when it's the right spot.\""
+      }
+    },
+    {
+      "face": 14,
+      "category": "he",
+      "difficulty": 1,
+      "title": {
+        "fr": "Côte à côte, en s'embrassant",
+        "en": "Side by Side, Kissing"
+      },
+      "bestFor": {
+        "fr": "l'intimité, les regards, les débutants",
+        "en": "intimacy, eye contact, beginners"
+      },
+      "setup": {
+        "fr": "Allongés face à face, tout près, jambes entremêlées. Il tend la main vers elle.",
+        "en": "Both lying facing each other, close, legs overlapping. He reaches across."
+      },
+      "how": {
+        "fr": "Du lubrifiant. Des cercles lents, en s'embrassant tout du long, front contre front.",
+        "en": "Lube. Slow circles, kissing throughout, foreheads together."
+      },
+      "tips": {
+        "fr": "Le baiser est l'essentiel — ne l'arrêtez pas pour la main. Regardez son visage de tout près. Demandez un retour en un mot toutes les trente secondes. Sa main peut couvrir la sienne pour changer la pression.",
+        "en": "The kissing is the point — don't stop it for the hand. Watch her face at close range. Ask for one-word feedback every thirty seconds. Her hand can cover his to change pressure."
+      },
+      "avoid": {
+        "fr": "Devenir silencieux. Laisser la main aller plus vite que les baisers.",
+        "en": "Going silent. Letting the hand get faster than the kissing."
+      },
+      "say": {
+        "fr": "« Plus vite, plus lentement, ou comme ça ? »",
+        "en": "\"Faster, slower, or stay?\""
+      }
+    },
+    {
+      "face": 15,
+      "category": "he",
+      "difficulty": 1,
+      "title": {
+        "fr": "Les Doigts en cuillère",
+        "en": "Spooning Fingers"
+      },
+      "bestFor": {
+        "fr": "paresseux, lent, à moitié endormi",
+        "en": "lazy, slow, half-asleep"
+      },
+      "setup": {
+        "fr": "Tous les deux sur le côté, lui derrière elle, un bras sous sa tête, une main libre.",
+        "en": "Both on their sides, he behind her, one arm under her head, one hand free."
+      },
+      "how": {
+        "fr": "Passer la main par-dessus sa hanche. Des cercles lents et réguliers avec deux doigts, la bouche contre sa nuque.",
+        "en": "Reach around her hip. Slow steady circles with two fingers, mouth at the back of her neck."
+      },
+      "tips": {
+        "fr": "Tout son corps contre son dos fait la moitié du travail. Gardez des mouvements paresseux et constants — cette position récompense la patience. Elle peut lui tenir l'avant-bras. Parlez doucement.",
+        "en": "His whole front against her back does half the work. Keep the strokes lazy and constant — this position rewards patience. Her hand can hold his forearm. Talk quietly."
+      },
+      "avoid": {
+        "fr": "Se précipiter. Rompre le contact des corps.",
+        "en": "Rushing. Breaking body contact."
+      },
+      "say": {
+        "fr": "« Dis-moi quand accélérer. »",
+        "en": "\"Tell me when to speed up.\""
+      }
+    },
+    {
+      "face": 16,
+      "category": "he",
+      "difficulty": 2,
+      "title": {
+        "fr": "Le « Viens par ici »",
+        "en": "The Come-Hither"
+      },
+      "bestFor": {
+        "fr": "une sensation intérieure en plus de la bouche",
+        "en": "internal sensation alongside the mouth"
+      },
+      "setup": {
+        "fr": "Comme la face 11, une main libre, paume vers le haut.",
+        "en": "As Face 11, one hand free, palm up."
+      },
+      "how": {
+        "fr": "Un doigt à l'intérieur, recourbé vers lui dans un lent geste de « viens ici », pendant que la bouche continue à l'extérieur.",
+        "en": "One finger inside, curled toward himself in a slow \"come here\" motion, while the mouth continues outside."
+      },
+      "tips": {
+        "fr": "C'est la courbe qui compte, pas la profondeur. Lent et ferme vaut mieux que rapide et léger. Deux doigts seulement quand un seul passe facilement. Continuez avec la bouche — le travail intérieur n'est qu'un soutien.",
+        "en": "The curl, not the depth, is what matters. Slow and firm beats fast and light. Two fingers only once one feels easy. Keep the mouth going — the internal work is the support act."
+      },
+      "avoid": {
+        "fr": "Des va-et-vient. Une courbe rapide et saccadée.",
+        "en": "Thrusting in and out. A fast jabbing curl."
+      },
+      "say": {
+        "fr": "« Dis-moi si c'est trop à l'intérieur. »",
+        "en": "\"Tell me if it's too much inside.\""
+      }
+    },
+    {
+      "face": 17,
+      "category": "he",
+      "difficulty": 2,
+      "title": {
+        "fr": "Oral par derrière",
+        "en": "Oral From Behind"
+      },
+      "bestFor": {
+        "fr": "la variété, un autre angle",
+        "en": "variety, a different angle"
+      },
+      "setup": {
+        "fr": "Elle est à genoux sur le lit, poitrine et avant-bras posés, hanches relevées. Il est à genoux derrière elle, ou allongé sur le dos en dessous d'elle et attire ses hanches vers lui.",
+        "en": "She kneels on the bed, chest and forearms down, hips raised. He kneels behind, or lies on his back beneath her and pulls her hips down."
+      },
+      "how": {
+        "fr": "La bouche par en dessous et par derrière, les mains sur ses hanches pour la stabiliser.",
+        "en": "Mouth from below and behind, hands on her hips holding her steady."
+      },
+      "tips": {
+        "fr": "Les hanches relevées ouvrent l'angle — travaillez par en dessous, la tête inclinée en arrière. Échauffez-la d'abord avec la face 11 ; celle-ci est difficile à froid. Ses hanches contrôlent la pression selon qu'elle descend plus ou moins.",
+        "en": "Raised hips open the angle — work from underneath with his head tilted back. Warm her up with Face 11 first; this one is hard cold. Her hips control the pressure by how low she drops."
+      },
+      "avoid": {
+        "fr": "Commencer par celle-ci. La laisser en suspens sans appui.",
+        "en": "Starting here. Letting her hover unsupported."
+      },
+      "say": {
+        "fr": "« Descends sur moi autant que tu veux. »",
+        "en": "\"Lower yourself onto me as much as you want.\""
+      }
+    },
+    {
+      "face": 18,
+      "category": "he",
+      "difficulty": 2,
+      "title": {
+        "fr": "La Douche",
+        "en": "The Shower"
+      },
+      "bestFor": {
+        "fr": "spontané, pour s'échauffer avant la suite",
+        "en": "spontaneous, warm-up before more"
+      },
+      "setup": {
+        "fr": "Elle est debout, dos au mur, un pied posé sur le bord de la baignoire ou sur un tabouret. Il est à genoux ou accroupi.",
+        "en": "She stands with her back to the wall, one foot up on the edge of the bath or a stool. He kneels or crouches."
+      },
+      "how": {
+        "fr": "Une main et la bouche ensemble, l'eau coulant sur vous deux.",
+        "en": "One hand and mouth together, water over both."
+      },
+      "tips": {
+        "fr": "L'eau emporte tout : utilisez plus les doigts que la langue et gardez la bouche sur le bon endroit sans la décoller. Gardez le jet loin d'elle. Le pied relevé ouvre l'angle. Une serviette pliée sous ses genoux.",
+        "en": "Water washes everything away — use fingers more than tongue and keep the mouth on the spot without lifting. Keep the stream off her. The raised foot opens the angle. Folded towel under his knees."
+      },
+      "avoid": {
+        "fr": "L'eau trop chaude. Un sol glissant.",
+        "en": "Too-hot water. A slippery floor."
+      },
+      "say": {
+        "fr": "« Baisse un peu l'eau. »",
+        "en": "\"Turn the water down a little.\""
+      }
+    },
+    {
+      "face": 19,
+      "category": "he",
+      "difficulty": 2,
+      "title": {
+        "fr": "Le Baiser scellé",
+        "en": "The Seal"
+      },
+      "bestFor": {
+        "fr": "une fin intense, pour les bouches confiantes",
+        "en": "intense finish, confident mouths"
+      },
+      "setup": {
+        "fr": "Elle est déjà bien échauffée par une autre face. Il se place directement sur le clitoris.",
+        "en": "She's already warmed up from another face. He settles directly over the clitoris."
+      },
+      "how": {
+        "fr": "Les lèvres scellées autour, une douce succion, la langue travaillant en dessous. Régulier et sans interruption.",
+        "en": "Lips sealed around it, gentle suction, tongue working underneath. Steady and unbroken."
+      },
+      "tips": {
+        "fr": "La succion doit ressembler à un baiser, pas à un aspirateur. Ne rompez pas le contact — tenez-le constant une minute entière à chaque fois. Ajoutez un doigt à l'intérieur si elle en veut plus. Gardez celle-ci pour la fin.",
+        "en": "Suction should be a kiss, not a vacuum. Don't break the seal — hold it constant for a full minute at a time. Add one finger inside if she wants more. Save this one as a finisher."
+      },
+      "avoid": {
+        "fr": "Trop de succion trop tôt. Quitter le bon endroit.",
+        "en": "Too much suction too early. Moving off the spot."
+      },
+      "say": {
+        "fr": "« Tape sur ma tête si c'est trop fort. »",
+        "en": "\"Tap my head if it's too strong.\""
+      }
+    },
+    {
+      "face": 20,
+      "category": "he",
+      "difficulty": 2,
+      "title": {
+        "fr": "La Montée",
+        "en": "The Build"
+      },
+      "bestFor": {
+        "fr": "les longues séances, la maîtrise",
+        "en": "long sessions, control"
+      },
+      "setup": {
+        "fr": "N'importe quelle position confortable, lui entre ses jambes. Convenez d'abord du signal d'arrêt.",
+        "en": "Any comfortable position with him between her legs. Agree the stop signal first."
+      },
+      "how": {
+        "fr": "L'amener tout près avec la bouche et les doigts, puis s'arrêter complètement vingt secondes. Reprendre lentement. Trois fois, puis la laisser jouir.",
+        "en": "Bring her close with mouth and fingers, then stop completely for twenty seconds. Restart slow. Three rounds, then let her finish."
+      },
+      "tips": {
+        "fr": "Arrêtez-vous avant qu'elle pense en avoir besoin — la plupart des gens attendent trop. Gardez une main posée sur sa cuisse pendant la pause pour ne pas rompre le contact. Parlez pendant la pause pour qu'elle paraisse voulue.",
+        "en": "Stop before she thinks she needs it — most people wait too long. Keep a hand resting on her thigh through the pause so contact doesn't fully break. Talk through the pause so it reads as deliberate."
+      },
+      "avoid": {
+        "fr": "S'arrêter trop tard. Reprendre à pleine intensité.",
+        "en": "Stopping too late. Restarting at full intensity."
+      },
+      "say": {
+        "fr": "« Dis-moi quand tu es tout près et je m'arrête. »",
+        "en": "\"Tell me when you're close and I'll stop.\""
+      }
+    },
+    {
+      "face": 21,
+      "category": "together",
+      "difficulty": 1,
+      "title": {
+        "fr": "Le Missionnaire",
+        "en": "Missionary"
+      },
+      "bestFor": {
+        "fr": "les regards, les premières fois, la proximité",
+        "en": "eye contact, first times, closeness"
+      },
+      "setup": {
+        "fr": "Elle est allongée sur le dos, les hanches au bord du lit ou sur un coussin. Il est à genoux ou allongé entre ses jambes.",
+        "en": "She lies on her back, hips at the edge of the bed or on a pillow. He kneels or lies between her legs."
+      },
+      "how": {
+        "fr": "Entrer lentement, s'arrêter à mi-chemin, tenir dix secondes, puis lent et profond. Front contre front.",
+        "en": "Enter slowly, pause halfway, hold ten seconds, then slow and deep. Foreheads together."
+      },
+      "tips": {
+        "fr": "Le coussin sous ses hanches améliore l'angle pour vous deux. Le poids sur ses coudes à lui, pas sur sa poitrine à elle. Gardez vos bouches proches — cette position est une affaire de visages. Ses jambes autour de ses hanches pour plus de profondeur, à plat pour un angle moins profond.",
+        "en": "The pillow under her hips improves the angle for both of you. Weight on his elbows, not her chest. Keep your mouths close — this position is about faces. Her legs around his hips for depth, flat for a shallower angle."
+      },
+      "avoid": {
+        "fr": "Enfouir son visage dans son cou. Des va-et-vient rapides dès le début.",
+        "en": "Burying his face in her neck. Fast thrusting from the start."
+      },
+      "say": {
+        "fr": "« Regarde-moi. »",
+        "en": "\"Look at me.\""
+      }
+    },
+    {
+      "face": 22,
+      "category": "together",
+      "difficulty": 1,
+      "title": {
+        "fr": "L'Andromaque",
+        "en": "Cowgirl"
+      },
+      "bestFor": {
+        "fr": "elle a le contrôle, vous vous regardez",
+        "en": "her control, watching each other"
+      },
+      "setup": {
+        "fr": "Il est allongé sur le dos. Elle le chevauche, à genoux, et descend à son rythme.",
+        "en": "He lies on his back. She straddles him, kneeling, and lowers at her own pace."
+      },
+      "how": {
+        "fr": "Elle contrôle entièrement la profondeur, l'angle et la vitesse. Les mains de lui sur ses hanches ou ses cuisses.",
+        "en": "She controls depth, angle and speed entirely. His hands on her hips or thighs."
+      },
+      "tips": {
+        "fr": "La meilleure position si elle est nerveuse ou peu expérimentée, car elle peut s'arrêter et tout ajuster. Lui suit, il ne pousse pas. Un coussin derrière sa tête pour qu'il puisse regarder. Les mains d'elle sur son torse pour l'équilibre.",
+        "en": "The best position for a nervous or inexperienced partner, because she can stop and adjust everything. He follows, doesn't thrust. A pillow behind his head so he can watch. Her hands on his chest for balance."
+      },
+      "avoid": {
+        "fr": "Qu'il pousse vers le haut et casse son rythme. Qu'elle se penche trop en avant.",
+        "en": "Him thrusting upward and breaking her rhythm. Her leaning too far forward."
+      },
+      "say": {
+        "fr": "« C'est toi qui décides de tout. Je te suis. »",
+        "en": "\"You set everything. I'll follow.\""
+      }
+    },
+    {
+      "face": 23,
+      "category": "together",
+      "difficulty": 1,
+      "title": {
+        "fr": "La Levrette",
+        "en": "Doggy Style"
+      },
+      "bestFor": {
+        "fr": "la profondeur, la prise, un rythme plus soutenu",
+        "en": "depth, grip, a firmer pace"
+      },
+      "setup": {
+        "fr": "Elle est à genoux sur le lit, poitrine et avant-bras posés, hanches relevées. Il est à genoux derrière elle, les mains sur ses hanches.",
+        "en": "She kneels on the bed, chest and forearms down, hips raised. He kneels behind, hands on her hips."
+      },
+      "how": {
+        "fr": "Entrer lentement. Des mouvements courts d'abord, plus longs une fois qu'elle est bien installée. Il tient ses hanches pour régler l'angle.",
+        "en": "Enter slowly. Short strokes first, longer once she's settled. He holds her hips to set the angle."
+      },
+      "tips": {
+        "fr": "La hauteur compte — elle devra peut-être baisser la poitrine, ou lui écarter davantage les genoux. Son dos se cambre naturellement ; ne l'aplatissez pas. Passez une main devant pour son clitoris. Parlez, puisque vous ne vous voyez pas.",
+        "en": "Height matters — she may need her chest lower or he may need to kneel wider. Her back arches naturally; don't flatten it. Reach around with one hand for her clitoris. Talk, since eye contact isn't available."
+      },
+      "avoid": {
+        "fr": "Commencer directement par de longs mouvements forts. Des hanches trop hautes ou trop basses.",
+        "en": "Going straight to long hard strokes. Hips held too high or too low."
+      },
+      "say": {
+        "fr": "« Hanches plus hautes ou plus basses ? »",
+        "en": "\"Higher or lower hips?\""
+      }
+    },
+    {
+      "face": 24,
+      "category": "together",
+      "difficulty": 1,
+      "title": {
+        "fr": "La Cuillère",
+        "en": "Spooning"
+      },
+      "bestFor": {
+        "fr": "lent, endormi, les longues séances",
+        "en": "slow, sleepy, long sessions"
+      },
+      "setup": {
+        "fr": "Tous les deux sur le côté, lui derrière elle, sa jambe du dessus ramenée vers sa poitrine. Il entre par derrière.",
+        "en": "Both on their sides, he behind her, her top leg drawn up toward her chest. He enters from behind."
+      },
+      "how": {
+        "fr": "Des mouvements lents et peu profonds. Un bras sous sa tête, une main libre sur sa hanche ou devant.",
+        "en": "Slow, shallow strokes. One arm under her head, one hand free on her hip or front."
+      },
+      "tips": {
+        "fr": "Sa jambe du dessus doit rester relevée — posée sur la jambe de lui ou tenue. C'est la position la plus détendue qui soit : gardez un rythme paresseux. La main libre de lui atteint l'avant. La bouche contre sa nuque. On tient facilement un rythme ici très longtemps.",
+        "en": "Her top leg needs to be up — resting on his leg or held. This is the most relaxed position there is, so keep the pace lazy. His free hand reaches her front. Mouth at her neck. It's easy to hold a rhythm here for a long time."
+      },
+      "avoid": {
+        "fr": "Chercher la profondeur. Sa jambe qui retombe.",
+        "en": "Trying to go deep. Her leg dropping."
+      },
+      "say": {
+        "fr": "« Lentement. Reste lent. »",
+        "en": "\"Slow. Keep it slow.\""
+      }
+    },
+    {
+      "face": 25,
+      "category": "together",
+      "difficulty": 2,
+      "title": {
+        "fr": "L'Andromaque inversée",
+        "en": "Reverse Cowgirl"
+      },
+      "bestFor": {
+        "fr": "un autre angle, le plaisir de regarder",
+        "en": "a different angle, watching"
+      },
+      "setup": {
+        "fr": "Il est allongé sur le dos. Elle le chevauche face à ses pieds, genoux écartés, les mains sur ses cuisses ou ses tibias.",
+        "en": "He lies on his back. She straddles him facing his feet, knees wide, hands on his thighs or shins."
+      },
+      "how": {
+        "fr": "Elle descend et contrôle le rythme, légèrement penchée en arrière.",
+        "en": "She lowers and controls the pace, leaning back slightly."
+      },
+      "tips": {
+        "fr": "Se pencher en arrière donne un angle que vous n'obtenez nulle part ailleurs. Les mains de lui sur ses hanches, ou passées devant elle. Il peut regarder son dos — qu'il le lui dise. Elle commence lentement : l'angle demande des ajustements.",
+        "en": "Leaning back changes the angle to something neither of you gets otherwise. His hands on her hips, or reaching around to her front. He can watch her back — tell her so. She goes slowly at first; the angle takes adjusting."
+      },
+      "avoid": {
+        "fr": "Se pencher trop en arrière et perdre l'angle. Rebondir vite trop tôt.",
+        "en": "Leaning too far back and losing the angle. Fast bouncing early."
+      },
+      "say": {
+        "fr": "« Penche-toi un peu en arrière et vas-y doucement. »",
+        "en": "\"Lean back a little and go slow.\""
+      }
+    },
+    {
+      "face": 26,
+      "category": "together",
+      "difficulty": 2,
+      "title": {
+        "fr": "Le Lotus",
+        "en": "Lotus"
+      },
+      "bestFor": {
+        "fr": "la proximité, face à face, peu d'effort",
+        "en": "closeness, face to face, low effort"
+      },
+      "setup": {
+        "fr": "Il est assis en tailleur ou jambes tendues. Elle s'assoit sur ses genoux face à lui, les jambes autour de sa taille, et descend.",
+        "en": "He sits cross-legged or with legs out. She sits in his lap facing him, legs around his waist, and lowers down."
+      },
+      "how": {
+        "fr": "Presque pas de va-et-vient — on se balance et on se frotte, poitrine contre poitrine.",
+        "en": "Almost no thrusting — rocking and grinding, chests together."
+      },
+      "tips": {
+        "fr": "Cette position est une affaire de contact, pas de mouvement. Balancez-vous plutôt que de pousser. Les bras l'un autour de l'autre. L'angle est peu profond : ne cherchez pas la profondeur. Un coussin sous lui s'il a besoin de soutien. Les baisers sont l'essentiel.",
+        "en": "This one is about contact, not motion. Rock rather than thrust. Arms around each other. The angle is shallow, so don't chase depth. A pillow under him if he needs support. Kissing is the main event."
+      },
+      "avoid": {
+        "fr": "Essayer de pousser fort — ça ne marche presque pas ici. Un sol dur.",
+        "en": "Trying to thrust hard — it barely works here. A hard floor."
+      },
+      "say": {
+        "fr": "« Balance-toi, ne pousse pas. »",
+        "en": "\"Just rock, don't thrust.\""
+      }
+    },
+    {
+      "face": 27,
+      "category": "together",
+      "difficulty": 2,
+      "title": {
+        "fr": "Les Jambes sur les épaules",
+        "en": "Legs on the Shoulders"
+      },
+      "bestFor": {
+        "fr": "la profondeur, une fin intense",
+        "en": "depth, an intense finish"
+      },
+      "setup": {
+        "fr": "Elle est allongée sur le dos. Il est à genoux et pose ses deux jambes sur ses épaules, en tenant ses cuisses.",
+        "en": "She lies on her back. He kneels and lifts both her legs onto his shoulders, holding her thighs."
+      },
+      "how": {
+        "fr": "Entrer lentement — c'est plus profond qu'il n'y paraît. Des mouvements réguliers et maîtrisés.",
+        "en": "Enter slowly — deeper than it looks. Steady, controlled thrusts."
+      },
+      "tips": {
+        "fr": "Commencez moins profond que ce qui semble nécessaire. Un coussin sous ses hanches aide. Elle peut tenir ses propres jambes s'il veut avoir les mains libres pour ses hanches. Ses bras écartés sur les côtés pour l'équilibre.",
+        "en": "Start shallower than you think you need to. A pillow under her hips helps. She can hold her own legs if he wants his hands free for her hips. Her arms out to the sides for balance."
+      },
+      "avoid": {
+        "fr": "Aller au plus profond dès le premier mouvement. Des jambes repoussées plus loin que ce qui est confortable.",
+        "en": "Full depth on the first stroke. Legs pushed further back than is comfortable."
+      },
+      "say": {
+        "fr": "« Dis-moi si c'est trop profond. »",
+        "en": "\"Tell me if it's too deep.\""
+      }
+    },
+    {
+      "face": 28,
+      "category": "together",
+      "difficulty": 2,
+      "title": {
+        "fr": "À plat ventre",
+        "en": "Prone"
+      },
+      "bestFor": {
+        "fr": "une fin ferme, proche et intense",
+        "en": "a firm, close, intense finish"
+      },
+      "setup": {
+        "fr": "Elle est allongée à plat ventre, jambes serrées, un coussin sous les hanches. Il s'allonge sur son dos et entre par derrière.",
+        "en": "She lies flat on her front, legs together, pillow under her hips. He lies over her back and enters from behind."
+      },
+      "how": {
+        "fr": "Des mouvements courts et serrés. Son poids sur ses avant-bras, de chaque côté d'elle.",
+        "en": "Short, tight strokes. Weight on his forearms either side of her."
+      },
+      "tips": {
+        "fr": "Les jambes serrées rendent la sensation plus étroite pour vous deux. Le coussin incline ses hanches selon un angle praticable. La bouche de lui contre son oreille, puisqu'il est juste là. Elle peut tourner la tête pour respirer et l'embrasser. Gardez des mouvements courts — les longs ne marchent pas ici.",
+        "en": "Legs together makes it tighter for both. The pillow tilts her hips to a workable angle. His mouth at her ear, since he's right there. She can turn her head for air and kissing. Keep strokes short — long ones don't work here."
+      },
+      "avoid": {
+        "fr": "Les longs mouvements. L'écraser de tout son poids.",
+        "en": "Long strokes. Crushing her with his full weight."
+      },
+      "say": {
+        "fr": "« Des petits mouvements. Reste tout près. »",
+        "en": "\"Short strokes. Stay close.\""
+      }
+    },
+    {
+      "face": 29,
+      "category": "together",
+      "difficulty": 2,
+      "title": {
+        "fr": "Au bord du lit",
+        "en": "Edge of the Bed"
+      },
+      "bestFor": {
+        "fr": "un angle fort, les mains de lui libres",
+        "en": "a strong angle with his hands free"
+      },
+      "setup": {
+        "fr": "Elle est allongée sur le dos tout au bord du lit, les pieds au sol ou sur ses cuisses. Il est debout entre ses jambes.",
+        "en": "She lies on her back at the very edge of the bed, feet on the floor or on his thighs. He stands between her legs."
+      },
+      "how": {
+        "fr": "Il tient ses hanches et entre lentement, en contrôlant la profondeur.",
+        "en": "He holds her hips and enters slowly, controlling depth."
+      },
+      "tips": {
+        "fr": "La hauteur du lit fait le travail et ses mains restent libres pour l'avant ou ses hanches. Attirez-la d'abord jusqu'au bord. Il peut se pencher sur elle pour l'embrasser.",
+        "en": "The bed height does the work and his hands are free for her front or her hips. Pull her to the edge first. He can lean over her for kissing."
+      },
+      "avoid": {
+        "fr": "Ses hanches qui glissent vers l'arrière. Aller profond trop tôt.",
+        "en": "Her hips sliding back. Going deep too early."
+      },
+      "say": {
+        "fr": "« Tire-moi jusqu'au bord et vas-y doucement. »",
+        "en": "\"Pull me to the edge and go slow.\""
+      }
+    },
+    {
+      "face": 30,
+      "category": "together",
+      "difficulty": 3,
+      "title": {
+        "fr": "Debout",
+        "en": "Standing"
+      },
+      "bestFor": {
+        "fr": "l'urgence, les embrasures de porte, les cuisines",
+        "en": "urgency, doorways, kitchens"
+      },
+      "setup": {
+        "fr": "Elle est debout, dos au mur, une jambe accrochée à sa hanche ou à son avant-bras. Il soutient sa cuisse et entre.",
+        "en": "She stands with her back to a wall, one leg hooked over his hip or forearm. He supports her thigh and enters."
+      },
+      "how": {
+        "fr": "Il soutient sa cuisse, des mouvements peu profonds et réguliers.",
+        "en": "He supports her thigh, thrusts shallow and steady."
+      },
+      "tips": {
+        "fr": "Le mur fait le travail — servez-vous-en. Soutenez sa cuisse avec l'avant-bras, pas avec la main. Elle peut passer les deux bras autour de son cou et une jambe autour de sa taille pour un meilleur angle. Mouvements peu profonds seulement ; ce n'est pas la position de la profondeur.",
+        "en": "The wall is doing the work — use it. Support her thigh with a forearm, not a hand. She can wrap both arms around his neck and one leg around his waist for a better angle. Shallow thrusts only; this isn't the position for depth."
+      },
+      "avoid": {
+        "fr": "Un mur ou un sol glissant. Des mouvements profonds qui vous déséquilibrent tous les deux.",
+        "en": "A slippery wall or floor. Deep thrusts that unbalance you both."
+      },
+      "say": {
+        "fr": "« Tiens ma jambe. Bien stable. »",
+        "en": "\"Hold my leg. Steady.\""
+      }
+    }
+  ]
+}

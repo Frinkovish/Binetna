@@ -1,0 +1,45 @@
+{
+  "_comment": "Game tuning. Change values here, no code change needed. features: remove a line to switch that feature off. access.passwordHash: SHA-256 of the password (npm run password -- <new password>); remove \"access\" for no password.",
+  "languages": [
+    {
+      "code": "fr",
+      "label": "Français",
+      "rtl": false
+    },
+    {
+      "code": "derja",
+      "label": "Derja",
+      "rtl": false
+    }
+  ],
+  "defaultLanguage": "fr",
+  "cardFiles": [
+    "cards/level_1.json",
+    "cards/level_2.json",
+    "cards/level_3.json",
+    "cards/level_4.json",
+    "cards/level_5.json",
+    "cards/level_6.json",
+    "cards/level_7.json"
+  ],
+  "specialCards": {
+    "enabled": true,
+    "chanceAfterEachCard": 0.12,
+    "maxPerLevel": 3,
+    "minCardsBetween": 3
+  },
+  "progression": {
+    "unlockNextLevelOnlyAfterCompletion": true,
+    "requireBothPlayersToStartLevel": true
+  },
+  "playerCount": 2,
+  "showTranslationByDefault": true,
+  "soundEffectsByDefault": true,
+  "features": {
+    "planner": "planner.json",
+    "dice": "dice.json"
+  },
+  "access": {
+    "passwordHash": "56b616b4b8729fbc9be7aa7a4ed726e9442eadafd286102810971ba5a1a7c399"
+  }
+}

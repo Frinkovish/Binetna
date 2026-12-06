@@ -1,0 +1,167 @@
+{
+  "cards": [
+    {
+      "id": "L4-Q01",
+      "level": 4,
+      "type": "question",
+      "text": {
+        "fr": "Quel fantasme n'as-tu jamais osé me confier ?",
+        "derja": "Anehou el fantasme elli 3omrek ma tjarra2t t9olhouli ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-Q02",
+      "level": 4,
+      "type": "question",
+      "text": {
+        "fr": "Quel est l'endroit le plus fou où tu aimerais qu'on s'embrasse ?",
+        "derja": "Win a7mag blasa t7eb nboussou ba3dhna fiha ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-Q03",
+      "level": 4,
+      "type": "question",
+      "text": {
+        "fr": "Qu'est-ce qui t'excite le plus chez moi ?",
+        "derja": "Chnowa akther 7aja fiya tcha3lek ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-Q04",
+      "level": 4,
+      "type": "question",
+      "text": {
+        "fr": "Décris une nuit parfaite à deux, sans rien omettre.",
+        "derja": "Ousef lila parfaite bin zouz, bla ma tnassa chay."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-Q05",
+      "level": 4,
+      "type": "question",
+      "text": {
+        "fr": "Quel souvenir intime avec moi repasses-tu dans ta tête ?",
+        "derja": "Anehi el dhekra el intime m3aya elli dima t3awedha fi rasek ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-Q06",
+      "level": 4,
+      "type": "question",
+      "text": {
+        "fr": "Préfères-tu prendre les commandes ou te laisser guider ?",
+        "derja": "T7eb enti elli t9oud walla t5alli rou7ek titwajjah ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-Q07",
+      "level": 4,
+      "type": "question",
+      "text": {
+        "fr": "Quel mot ou quelle phrase de ma part te fait le plus d'effet ?",
+        "derja": "Anehi el kelma elli ki n9olhalek tetaththar akther ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-Q08",
+      "level": 4,
+      "type": "question",
+      "text": {
+        "fr": "Y a-t-il un jeu de rôle qui t'intrigue ?",
+        "derja": "Famma jeu de rôle ychaddek walla y7ayrek ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-C01",
+      "level": 4,
+      "type": "challenge",
+      "text": {
+        "fr": "Embrasse ton/ta partenaire passionnément pendant 30 secondes.",
+        "derja": "Bous chrikek b 7arara 30 seconde."
+      },
+      "duration": 30,
+      "is_active": true
+    },
+    {
+      "id": "L4-C02",
+      "level": 4,
+      "type": "challenge",
+      "text": {
+        "fr": "Bande les yeux de ton/ta partenaire et offre-lui trois baisers surprises.",
+        "derja": "Ghatti 3inin chrikek w a3tih tletha bousat surprise."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-C03",
+      "level": 4,
+      "type": "challenge",
+      "text": {
+        "fr": "Décris à voix basse ce que tu aimerais faire ce soir.",
+        "derja": "Ousef b sout wti chnowa t7eb ta3mel elléla."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-C04",
+      "level": 4,
+      "type": "challenge",
+      "text": {
+        "fr": "Enlève très lentement un vêtement de ton choix à ton/ta partenaire.",
+        "derja": "Na77i 9at3a men lbes chrikek t5tarha, bchwaya barcha."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-C05",
+      "level": 4,
+      "type": "challenge",
+      "text": {
+        "fr": "Fais une danse sensuelle pour ton/ta partenaire.",
+        "derja": "Orkos rakssa sensuelle l chrikek."
+      },
+      "duration": 60,
+      "is_active": true
+    },
+    {
+      "id": "L4-C06",
+      "level": 4,
+      "type": "challenge",
+      "text": {
+        "fr": "Mime ton fantasme sans dire un mot. Ton/ta partenaire doit deviner.",
+        "derja": "Mathel el fantasme mte3ek bla klem, w chrikek y9assem."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L4-C07",
+      "level": 4,
+      "type": "challenge",
+      "text": {
+        "fr": "Pendant 1 minute, embrasse ton/ta partenaire. Il/elle n'a pas le droit de te toucher.",
+        "derja": "D9i9a, bous chrikek. Houwa ma3andouch el 7a9 yelmsek."
+      },
+      "duration": 60,
+      "is_active": true
+    },
+    {
+      "id": "L4-C08",
+      "level": 4,
+      "type": "challenge",
+      "text": {
+        "fr": "Écris un mot coquin sur la peau de ton/ta partenaire, du bout du doigt.",
+        "derja": "Ekteb kelma coquine 3la jeld chrikek b sob3ek."
+      },
+      "is_active": true
+    }
+  ]
+}

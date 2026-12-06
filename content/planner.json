@@ -1,0 +1,103 @@
+{
+  "_comment": "Guided evening. durations in minutes. minutes = time estimates used to fit cards into the evening (a card can override with \"estimate\"). Each pace: levels it travels through, weights = share of time per level, challengeShare = share of challenges vs questions, diceRolls = dice rolls at the end (if dice.json exists).",
+  "durations": [
+    30,
+    60,
+    90
+  ],
+  "defaultDuration": 60,
+  "defaultPace": "average",
+  "extendMinutes": 15,
+  "rebalance": true,
+  "minutes": {
+    "question": 2,
+    "challenge": 3,
+    "timedChallengeExtra": 1,
+    "dice": 6
+  },
+  "paces": [
+    {
+      "id": "slow",
+      "icon": "heart",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "weights": [
+        3,
+        3,
+        2
+      ],
+      "challengeShare": 0.35,
+      "diceRolls": 0,
+      "name": {
+        "fr": "Doux",
+        "derja": "Bchwaya",
+        "en": "Slow"
+      },
+      "description": {
+        "fr": "On prend le temps : confidences et tendresse, sans aller trop loin.",
+        "en": "Take your time: confidences and tenderness, without going too far."
+      }
+    },
+    {
+      "id": "average",
+      "icon": "flame",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights": [
+        1,
+        1.2,
+        1.2,
+        1.2,
+        1
+      ],
+      "challengeShare": 0.5,
+      "diceRolls": 0,
+      "name": {
+        "fr": "Équilibré",
+        "derja": "Mwazen",
+        "en": "Balanced"
+      },
+      "description": {
+        "fr": "Une montée progressive, des premières confidences jusqu'à « Entre Nous ».",
+        "en": "A gradual build, from first confidences to 'Entre Nous'."
+      }
+    },
+    {
+      "id": "intense",
+      "icon": "heart_fire",
+      "levels": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "weights": [
+        0.8,
+        1,
+        1,
+        1.5,
+        1.7
+      ],
+      "challengeShare": 0.65,
+      "diceRolls": 2,
+      "name": {
+        "fr": "Intense",
+        "derja": "Bel 9wi",
+        "en": "Intense"
+      },
+      "description": {
+        "fr": "Plus de défis, une montée rapide vers les niveaux explicites, et les dés pour finir.",
+        "en": "More challenges, a quick climb to the explicit levels, and dice to finish."
+      }
+    }
+  ]
+}

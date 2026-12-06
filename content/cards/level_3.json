@@ -1,0 +1,168 @@
+{
+  "cards": [
+    {
+      "id": "L3-Q01",
+      "level": 3,
+      "type": "question",
+      "text": {
+        "fr": "Où aimes-tu le plus que je te touche ?",
+        "derja": "Win t7eb akther nlamsek ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-Q02",
+      "level": 3,
+      "type": "question",
+      "text": {
+        "fr": "Quel est le câlin le plus mémorable qu'on ait partagé ?",
+        "derja": "Chnowa a7la câlin 3malneh m3a ba3dhna ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-Q03",
+      "level": 3,
+      "type": "question",
+      "text": {
+        "fr": "Préfères-tu les caresses lentes ou les gestes spontanés ?",
+        "derja": "T7eb el caresses bchwaya walla el 7arakat el spontanées ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-Q04",
+      "level": 3,
+      "type": "question",
+      "text": {
+        "fr": "Qu'est-ce qui te fait te sentir en sécurité dans mes bras ?",
+        "derja": "Chnowa y5allik t7es rou7ek fi amen bin dra3ayya ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-Q05",
+      "level": 3,
+      "type": "question",
+      "text": {
+        "fr": "Quel geste tendre aimerais-tu recevoir plus souvent ?",
+        "derja": "Anehi el 7araka el 7nina elli t7ebha akther ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-Q06",
+      "level": 3,
+      "type": "question",
+      "text": {
+        "fr": "Quelle partie de ton corps est la plus sensible ?",
+        "derja": "Anehi akther blasa sensible fi jesmek ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-Q07",
+      "level": 3,
+      "type": "question",
+      "text": {
+        "fr": "Quel parfum ou quelle sensation t'évoque l'intimité ?",
+        "derja": "Chnowa el ri7a walla el i7sas elli yfakrek bel intimité ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-Q08",
+      "level": 3,
+      "type": "question",
+      "text": {
+        "fr": "À quel moment te sens-tu le plus proche de moi ?",
+        "derja": "Waqtech t7es rou7ek a9reb li ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-C01",
+      "level": 3,
+      "type": "challenge",
+      "text": {
+        "fr": "Masse les épaules de ton/ta partenaire pendant 2 minutes.",
+        "derja": "A3mel massage l ktéf chrikek d9i9tin."
+      },
+      "duration": 120,
+      "is_active": true
+    },
+    {
+      "id": "L3-C02",
+      "level": 3,
+      "type": "challenge",
+      "text": {
+        "fr": "Les yeux fermés, devine quelle partie de ton corps ton/ta partenaire touche.",
+        "derja": "Ghammadh 3inik w 9assem anehi blasa chrikek yelmesha."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-C03",
+      "level": 3,
+      "type": "challenge",
+      "text": {
+        "fr": "Dessine des formes du bout du doigt dans le dos de ton/ta partenaire. Il/elle doit deviner.",
+        "derja": "Orsem achkel b sob3ek fi dhar chrikek, w houwa lazem y9assem."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-C04",
+      "level": 3,
+      "type": "challenge",
+      "text": {
+        "fr": "Front contre front, respirez au même rythme pendant 1 minute.",
+        "derja": "Jbin 3la jbin, tnaffsou kif kif d9i9a."
+      },
+      "duration": 60,
+      "is_active": true
+    },
+    {
+      "id": "L3-C05",
+      "level": 3,
+      "type": "challenge",
+      "text": {
+        "fr": "Embrasse lentement le poignet puis l'intérieur du bras de ton/ta partenaire.",
+        "derja": "Bous bchwaya me3sem chrikek w ba3d dakhel dra3ou."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L3-C06",
+      "level": 3,
+      "type": "challenge",
+      "text": {
+        "fr": "Caresse les cheveux de ton/ta partenaire pendant une minute.",
+        "derja": "Mass7 3la cha3r chrikek d9i9a."
+      },
+      "duration": 60,
+      "is_active": true
+    },
+    {
+      "id": "L3-C07",
+      "level": 3,
+      "type": "challenge",
+      "text": {
+        "fr": "Allongez-vous l'un contre l'autre en silence pendant 2 minutes.",
+        "derja": "Tmeddou 7dha ba3dhkom fi skout d9i9tin."
+      },
+      "duration": 120,
+      "is_active": true
+    },
+    {
+      "id": "L3-C08",
+      "level": 3,
+      "type": "challenge",
+      "text": {
+        "fr": "Guide la main de ton/ta partenaire là où tu aimes être caressé·e (par-dessus les vêtements).",
+        "derja": "Wajjah yed chrikek lel blasa elli t7eb tetmass fiha (fou9 el 7wayej)."
+      },
+      "is_active": true
+    }
+  ]
+}

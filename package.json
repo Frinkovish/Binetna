@@ -1,0 +1,13 @@
+{
+  "name": "binatna",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BINATNA / بيناتنا — jeu de cartes pour couples (web, mobile-first)",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs 8080",
+    "test": "node --test tests/game.test.mjs",
+    "validate": "node tools/validate-content.mjs",
+    "password": "node tools/hash-password.mjs"
+  }
+}

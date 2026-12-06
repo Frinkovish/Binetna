@@ -1,0 +1,168 @@
+{
+  "cards": [
+    {
+      "id": "L1-Q01",
+      "level": 1,
+      "type": "question",
+      "text": {
+        "fr": "Quelle a été ta toute première impression de moi ?",
+        "derja": "Chnowa awel impression 3malthelek 3liya ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-Q02",
+      "level": 1,
+      "type": "question",
+      "text": {
+        "fr": "Quel est ton moment préféré avec moi ?",
+        "derja": "Chnowa a7la moment 3echneh ma3 ba3dhna ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-Q03",
+      "level": 1,
+      "type": "question",
+      "text": {
+        "fr": "Qu'est-ce qui t'a attiré·e chez moi en premier ?",
+        "derja": "Chnowa awel 7aja chaddetek fiya ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-Q04",
+      "level": 1,
+      "type": "question",
+      "text": {
+        "fr": "Quel petit détail chez moi te fait sourire ?",
+        "derja": "Chnowa el détail esghir fiya elli y5allik tetbassem ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-Q05",
+      "level": 1,
+      "type": "question",
+      "text": {
+        "fr": "Si on partait en voyage demain, où irais-tu avec moi ?",
+        "derja": "Ken nsafrou ghodwa, win t7eb temchi m3aya ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-Q06",
+      "level": 1,
+      "type": "question",
+      "text": {
+        "fr": "Quelle chanson te fait penser à nous ?",
+        "derja": "Anehi el ghneya elli tfakrek fina ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-Q07",
+      "level": 1,
+      "type": "question",
+      "text": {
+        "fr": "Quel compliment aimerais-tu entendre plus souvent ?",
+        "derja": "Anehou el compliment elli t7eb tesm3ou akther ?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-Q08",
+      "level": 1,
+      "type": "question",
+      "text": {
+        "fr": "Décris notre premier rendez-vous en trois mots.",
+        "derja": "Ousef awel rendez-vous mte3na b tletha klem."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-C01",
+      "level": 1,
+      "type": "challenge",
+      "text": {
+        "fr": "Regarde ton/ta partenaire dans les yeux pendant 30 secondes sans rire.",
+        "derja": "Ochkhos fi 3inin chrikek 30 seconde bla ma tadh7ek."
+      },
+      "duration": 30,
+      "is_active": true
+    },
+    {
+      "id": "L1-C02",
+      "level": 1,
+      "type": "challenge",
+      "text": {
+        "fr": "Fais trois compliments sincères à ton/ta partenaire.",
+        "derja": "A3ti tletha compliments men 9albek l chrikek."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-C03",
+      "level": 1,
+      "type": "challenge",
+      "text": {
+        "fr": "Imite la façon dont ton/ta partenaire essaie de te séduire.",
+        "derja": "A3mel kifech chrikek y7awel ychaddek."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-C04",
+      "level": 1,
+      "type": "challenge",
+      "text": {
+        "fr": "Prends la main de ton/ta partenaire et raconte un souvenir heureux à deux.",
+        "derja": "Ochd yed chrikek w a7kilou 3la dhekra 7lowa 3echtouha m3a ba3dhkom."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L1-C05",
+      "level": 1,
+      "type": "challenge",
+      "text": {
+        "fr": "Dansez un slow ensemble, sans musique ou sur la chanson de votre choix.",
+        "derja": "Orkzou slow m3a ba3dhkom, bla musique walla 3la ghneya t5tarouha."
+      },
+      "duration": 60,
+      "is_active": true
+    },
+    {
+      "id": "L1-C06",
+      "level": 1,
+      "type": "challenge",
+      "text": {
+        "fr": "Dessine le portrait de ton/ta partenaire en 60 secondes.",
+        "derja": "Orsem chrikek fi 60 seconde."
+      },
+      "duration": 60,
+      "is_active": true
+    },
+    {
+      "id": "L1-C07",
+      "level": 1,
+      "type": "challenge",
+      "text": {
+        "fr": "Faites-vous un câlin de 20 secondes, sans parler.",
+        "derja": "A3mlou câlin 20 seconde, bla klem."
+      },
+      "duration": 20,
+      "is_active": true
+    },
+    {
+      "id": "L1-C08",
+      "level": 1,
+      "type": "challenge",
+      "text": {
+        "fr": "Envoie un message doux à ton/ta partenaire, même s'il/elle est juste à côté.",
+        "derja": "Ab3ath message 7lou l chrikek, 7atta ken 7dhek."
+      },
+      "is_active": true
+    }
+  ]
+}

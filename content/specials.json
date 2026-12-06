@@ -1,0 +1,84 @@
+{
+  "_comment": "Special cards. effect is fixed in code: skip | redraw | pause | joker | reverse. Everything else (texts, weights, variants) is editable. {player} / {other} are replaced by player names.",
+  "specials": [
+    {
+      "id": "SP-PASS",
+      "effect": "skip",
+      "icon": "heart",
+      "weight": 2,
+      "is_active": true,
+      "title": { "fr": "Pass", "derja": "Pass" },
+      "text": {
+        "fr": "Tour libre ! Personne ne joue cette fois. Profitez-en pour un bisou.",
+        "derja": "Dawra bla lo3b ! 7atta 7ad ma yel3ab. Esta8lou el forsa l bousa."
+      },
+      "action": { "fr": "Continuer", "derja": "Nkammlou" }
+    },
+    {
+      "id": "SP-SWITCH",
+      "effect": "redraw",
+      "icon": "switch",
+      "weight": 2,
+      "is_active": true,
+      "title": { "fr": "Switch", "derja": "Switch" },
+      "text": {
+        "fr": "Le hasard change d'avis… Piochez une autre carte !",
+        "derja": "El zhar baddel ra2you… Ochdou carta o5ra !"
+      },
+      "action": { "fr": "Piocher", "derja": "Ochd carta" }
+    },
+    {
+      "id": "SP-PAUSE",
+      "effect": "pause",
+      "icon": "pause",
+      "weight": 1,
+      "is_active": true,
+      "title": { "fr": "Pause", "derja": "Pause" },
+      "text": {
+        "fr": "Une pause bien méritée : un verre d'eau, un câlin, et on reprend.",
+        "derja": "Pause mest7a9inha : kes me, câlin, w nkammlou."
+      },
+      "action": { "fr": "Faire une pause", "derja": "Na3mlou pause" }
+    },
+    {
+      "id": "SP-JOKER",
+      "effect": "joker",
+      "icon": "gift",
+      "weight": 2,
+      "is_active": true,
+      "title": { "fr": "Joker", "derja": "Joker" },
+      "variants": [
+        {
+          "fr": "Le choix de l'autre : {other} invente la prochaine question ou le prochain défi pour {player}.",
+          "derja": "Ikhtiyar el e5er : {other} y5ammem fi sou2el walla ta7adi l {player}."
+        },
+        {
+          "fr": "Bisou gratuit : {player} réclame un baiser où il/elle veut.",
+          "derja": "Bousa bla flous : {player} y7ot bousa fil blasa elli y7ebha."
+        },
+        {
+          "fr": "Massage express : {other} offre 1 minute de massage à {player}.",
+          "derja": "Massage express : {other} ya3mel d9i9a massage l {player}."
+        },
+        {
+          "fr": "Petit vœu : {player} formule un petit souhait que {other} réalise ce soir.",
+          "derja": "Tmenni sghira : {player} yetmanna 7aja w {other} y7a99a9ha elléla."
+        }
+      ],
+      "action": { "fr": "Continuer", "derja": "Nkammlou" }
+    },
+    {
+      "id": "SP-REVERSE",
+      "effect": "reverse",
+      "icon": "reverse",
+      "weight": 1,
+      "is_active": true,
+      "title": { "fr": "Reverse", "derja": "Reverse" },
+      "text": {
+        "fr": "On inverse ! C'est maintenant {other} qui commence.",
+        "derja": "N9allbou ! Tawa {other} howa elli yebda."
+      },
+      "action": { "fr": "Inverser", "derja": "N9allbou" }
+    }
+  ]
+}

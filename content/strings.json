@@ -1,0 +1,461 @@
+{
+  "_comment": "All interface texts. Keys are used by the code; values can be edited freely. {placeholders} are filled by the app.",
+  "strings": {
+    "app.subtitle": {
+      "fr": "Le jeu des couples",
+      "derja": "Lo3bet el couples"
+    },
+    "app.tagline": {
+      "fr": "Plus qu'un jeu… une aventure à deux.",
+      "derja": "Akther men lo3ba… aventure bin zouz."
+    },
+    "welcome.start": {
+      "fr": "Commencer",
+      "derja": "Yallah nebdew"
+    },
+    "welcome.resume": {
+      "fr": "Reprendre · Niveau {level}",
+      "derja": "Nkammlou · Niveau {level}"
+    },
+    "welcome.newGame": {
+      "fr": "Choisir un niveau",
+      "derja": "N5tarou niveau"
+    },
+    "levels.title": {
+      "fr": "Choisissez votre niveau",
+      "derja": "Ikhtarou el niveau"
+    },
+    "levels.subtitle": {
+      "fr": "Explorez étape par étape…",
+      "derja": "Bchwaya bchwaya…"
+    },
+    "levels.locked": {
+      "fr": "Terminez le niveau précédent",
+      "derja": "Kammlou el niveau elli 9bal"
+    },
+    "levels.done": {
+      "fr": "Terminé",
+      "derja": "Kmel"
+    },
+    "levels.progress": {
+      "fr": "Votre progression",
+      "derja": "El progression mte3kom"
+    },
+    "level.label": {
+      "fr": "Niveau {level}",
+      "derja": "Niveau {level}"
+    },
+    "card.question": {
+      "fr": "Question",
+      "derja": "Sou2el"
+    },
+    "card.challenge": {
+      "fr": "Défi",
+      "derja": "Ta7adi"
+    },
+    "card.special": {
+      "fr": "Carte spéciale",
+      "derja": "Carta spéciale"
+    },
+    "turn.starts": {
+      "fr": "{player} commence",
+      "derja": "{player} yebda"
+    },
+    "turn.answering": {
+      "fr": "{player} répond, puis {other}",
+      "derja": "{player} yjeweb, ba3d {other}"
+    },
+    "turn.playing": {
+      "fr": "À {player} de jouer !",
+      "derja": "Dawr {player} !"
+    },
+    "player.1": {
+      "fr": "Joueur 1",
+      "derja": "Lé3eb 1"
+    },
+    "player.2": {
+      "fr": "Joueur 2",
+      "derja": "Lé3eb 2"
+    },
+    "action.answer": {
+      "fr": "Répondre",
+      "derja": "Jéweb"
+    },
+    "action.start": {
+      "fr": "C'est parti !",
+      "derja": "Yallah !"
+    },
+    "action.next": {
+      "fr": "Carte suivante",
+      "derja": "Carta jeya"
+    },
+    "action.done": {
+      "fr": "Terminé",
+      "derja": "Kmelna"
+    },
+    "action.skip": {
+      "fr": "Passer",
+      "derja": "Fout"
+    },
+    "action.switch": {
+      "fr": "Changer",
+      "derja": "Baddel"
+    },
+    "action.pause": {
+      "fr": "Pause",
+      "derja": "Pause"
+    },
+    "answer.hint": {
+      "fr": "Prenez votre temps. Chacun répond à voix haute.",
+      "derja": "Bchwaya 3likom. Kol wa7ed yjeweb b sout 3ali."
+    },
+    "timer.pause": {
+      "fr": "Pause chrono",
+      "derja": "Wa99ef el chrono"
+    },
+    "timer.resume": {
+      "fr": "Reprendre",
+      "derja": "Kammel"
+    },
+    "timer.over": {
+      "fr": "Temps écoulé !",
+      "derja": "Wfé el wa9t !"
+    },
+    "pause.title": {
+      "fr": "Petite pause",
+      "derja": "Pause sghira"
+    },
+    "pause.body": {
+      "fr": "Prenez votre temps. Votre partie vous attend.",
+      "derja": "Bchwaya 3likom. El partie testanna fikom."
+    },
+    "pause.resume": {
+      "fr": "Reprendre",
+      "derja": "Nkammlou"
+    },
+    "pause.quit": {
+      "fr": "Retour aux niveaux",
+      "derja": "Narj3ou lel niveaux"
+    },
+    "complete.title": {
+      "fr": "Bravo ! Niveau terminé ❤️",
+      "derja": "Bravo ! Kammeltou el niveau ❤️"
+    },
+    "complete.body": {
+      "fr": "Vous êtes prêts pour plus de complicité…",
+      "derja": "Wallitou 7adhrin l akther complicité…"
+    },
+    "complete.next": {
+      "fr": "Passer au niveau suivant",
+      "derja": "Niveau elli ba3dou"
+    },
+    "complete.replay": {
+      "fr": "Rejouer ce niveau",
+      "derja": "N3awdou el niveau hedha"
+    },
+    "complete.pause": {
+      "fr": "Faire une pause",
+      "derja": "Na3mlou pause"
+    },
+    "complete.finalTitle": {
+      "fr": "Vous avez tout exploré ❤️",
+      "derja": "Ktachaftou kol chay ❤️"
+    },
+    "complete.finalBody": {
+      "fr": "Merci d'avoir joué ensemble. Revenez quand vous voulez.",
+      "derja": "Ya3tikom es-sa77a 3al lo3b m3a ba3dhkom. Arj3ou wa9t elli t7ebbou."
+    },
+    "complete.home": {
+      "fr": "Retour à l'accueil",
+      "derja": "Narj3ou lel accueil"
+    },
+    "agree.title": {
+      "fr": "On y va ensemble ?",
+      "derja": "Nemchiw m3a ba3dhna ?"
+    },
+    "agree.body": {
+      "fr": "Le niveau {level} commence seulement si vous êtes d'accord tous les deux.",
+      "derja": "El niveau {level} ma yebda ken ma tkounou mtaf9in ezzouz."
+    },
+    "agree.button": {
+      "fr": "{player} : d'accord",
+      "derja": "{player} : mwefe9"
+    },
+    "agree.cancel": {
+      "fr": "Pas maintenant",
+      "derja": "Mouch tawa"
+    },
+    "settings.title": {
+      "fr": "Réglages",
+      "derja": "Réglages"
+    },
+    "settings.language": {
+      "fr": "Langue",
+      "derja": "Lougha"
+    },
+    "settings.translation": {
+      "fr": "Afficher la traduction sur les cartes",
+      "derja": "Werri el traduction 3al cartes"
+    },
+    "settings.sound": {
+      "fr": "Effets sonores",
+      "derja": "Effets sonores"
+    },
+    "settings.reset": {
+      "fr": "Réinitialiser la partie",
+      "derja": "Na7i el partie"
+    },
+    "settings.resetConfirm": {
+      "fr": "Toute la progression sera effacée. Continuer ?",
+      "derja": "El progression lkol bech titfasa5. Nkammlou ?"
+    },
+    "settings.resetDone": {
+      "fr": "Partie réinitialisée",
+      "derja": "El partie tfass5et"
+    },
+    "settings.rules": {
+      "fr": "Règles & consentement",
+      "derja": "9awa3ed & consentement"
+    },
+    "common.cancel": {
+      "fr": "Annuler",
+      "derja": "Batel"
+    },
+    "common.confirm": {
+      "fr": "Confirmer",
+      "derja": "Akked"
+    },
+    "common.back": {
+      "fr": "Retour",
+      "derja": "Rja3"
+    },
+    "pause.elapsed": {
+      "fr": "Vous jouez ensemble depuis {minutes} min",
+      "derja": "Tal3bou m3a ba3dhkom men {minutes} d9i9a"
+    },
+    "detail.time": {
+      "fr": "Durée",
+      "derja": "Wa9t"
+    },
+    "detail.roles": {
+      "fr": "Rôles",
+      "derja": "Chkoun ya3mel chnowa"
+    },
+    "detail.guidance": {
+      "fr": "Conseil",
+      "derja": "Nasi7a"
+    },
+    "detail.consent": {
+      "fr": "Consentement",
+      "derja": "Consentement"
+    },
+    "welcome.resumePlan": {
+      "fr": "Reprendre la soirée",
+      "derja": "Nkammlou es-sahria"
+    },
+    "plan.title": {
+      "fr": "Votre soirée",
+      "derja": "Sahritkom"
+    },
+    "plan.subtitle": {
+      "fr": "Choisissez la durée et le rythme, on s'occupe du reste.",
+      "derja": "Ikhtarou el wa9t wel rythme, w a7na nkammlou."
+    },
+    "plan.duration": {
+      "fr": "Durée",
+      "derja": "El wa9t"
+    },
+    "plan.pace": {
+      "fr": "Rythme",
+      "derja": "El rythme"
+    },
+    "plan.levels": {
+      "fr": "Niveaux {from} à {to}",
+      "derja": "Niveaux {from} → {to}"
+    },
+    "plan.withDice": {
+      "fr": "+ dés",
+      "derja": "+ dés"
+    },
+    "plan.start": {
+      "fr": "Lancer la soirée",
+      "derja": "Nebdew es-sahria"
+    },
+    "plan.free": {
+      "fr": "Ou choisir un niveau librement",
+      "derja": "Walla ikhtarou niveau wa7dkom"
+    },
+    "plan.remaining": {
+      "fr": "≈ {minutes} min restantes",
+      "derja": "≈ {minutes} d9i9a ba9yin"
+    },
+    "plan.gateTitle": {
+      "fr": "Niveau suivant",
+      "derja": "Niveau elli ba3dou"
+    },
+    "plan.gateFirst": {
+      "fr": "La soirée commence",
+      "derja": "Es-sahria tebda"
+    },
+    "plan.gateBody": {
+      "fr": "On continue avec le niveau {level} seulement si vous êtes d'accord tous les deux.",
+      "derja": "Nkammlou bel niveau {level} ken ezzouz mwef9in."
+    },
+    "plan.stay": {
+      "fr": "Rester au niveau {level}",
+      "derja": "Nob9aw fel niveau {level}"
+    },
+    "plan.notNow": {
+      "fr": "Pas ce soir",
+      "derja": "Mouch elléla"
+    },
+    "plan.doneTitle": {
+      "fr": "Soirée terminée ❤️",
+      "derja": "Kmlet es-sahria ❤️"
+    },
+    "plan.doneBody": {
+      "fr": "{cards} cartes partagées en {minutes} min.",
+      "derja": "{cards} cartes fi {minutes} d9i9a."
+    },
+    "plan.more": {
+      "fr": "Encore {minutes} minutes",
+      "derja": "Zid {minutes} d9i9a"
+    },
+    "plan.home": {
+      "fr": "Retour à l'accueil",
+      "derja": "Narj3ou lel accueil"
+    },
+    "plan.diceTitle": {
+      "fr": "Place aux dés",
+      "derja": "Dawr el dés"
+    },
+    "plan.diceBody": {
+      "fr": "Lancez les dés et laissez le hasard choisir ce que vous faites.",
+      "derja": "Erm9ou el dés w 5alliw el zhar y5tar."
+    },
+    "plan.diceGo": {
+      "fr": "Lancer les dés",
+      "derja": "Erm9ou el dés"
+    },
+    "plan.diceSkip": {
+      "fr": "Passer",
+      "derja": "Fout"
+    },
+    "dice.any": {
+      "fr": "Au hasard",
+      "derja": "Bel zhar"
+    },
+    "dice.maxDifficulty": {
+      "fr": "Difficulté max",
+      "derja": "Difficulté max"
+    },
+    "dice.roll": {
+      "fr": "Lancer le dé",
+      "derja": "Erm9 el dé"
+    },
+    "dice.rollAgain": {
+      "fr": "C'est fait ! Relancer",
+      "derja": "Kmelna ! Erm9 men jdid"
+    },
+    "dice.reroll": {
+      "fr": "Relance",
+      "derja": "Relance"
+    },
+    "dice.rerollHint": {
+      "fr": "Une relance chacun·e par soirée, pour refuser une face.",
+      "derja": "Relance wa7da l kol wa7ed fel lila."
+    },
+    "dice.downgrade": {
+      "fr": "Juste une minute",
+      "derja": "Ken d9i9a"
+    },
+    "dice.downgraded": {
+      "fr": "Version douce : on essaie juste une minute.",
+      "derja": "Version douce : njarbou d9i9a barka."
+    },
+    "dice.rules": {
+      "fr": "Règles",
+      "derja": "9awa3ed"
+    },
+    "dice.face": {
+      "fr": "Face {n}",
+      "derja": "Face {n}"
+    },
+    "dice.difficulty": {
+      "fr": "Difficulté",
+      "derja": "Difficulté"
+    },
+    "dice.bestFor": {
+      "fr": "Idéal pour",
+      "derja": "Behi l"
+    },
+    "dice.setup": {
+      "fr": "Installation",
+      "derja": "Kifech t7atou"
+    },
+    "dice.how": {
+      "fr": "Comment",
+      "derja": "Kifech"
+    },
+    "dice.tips": {
+      "fr": "Astuces",
+      "derja": "Nasa2e7"
+    },
+    "dice.avoid": {
+      "fr": "À éviter",
+      "derja": "Rod belek"
+    },
+    "dice.say": {
+      "fr": "À dire",
+      "derja": "9oul"
+    },
+    "dice.locked": {
+      "fr": "Disponible après le niveau {level}",
+      "derja": "Ba3d el niveau {level}"
+    },
+    "dice.backToPlan": {
+      "fr": "Retour à la soirée",
+      "derja": "Narj3ou lel sahria"
+    },
+    "dice.empty": {
+      "fr": "Aucune face pour ce choix : augmentez la difficulté.",
+      "derja": "Famma 7atta face : zid fel difficulté."
+    },
+    "dice.prompt": {
+      "fr": "Choisissez une catégorie, puis lancez.",
+      "derja": "Ikhtarou catégorie, w erm9ou."
+    },
+    "welcome.newEvening": {
+      "fr": "Nouvelle soirée",
+      "derja": "Sahria jdida"
+    },
+    "common.ok": {
+      "fr": "Compris",
+      "derja": "Fhemt"
+    },
+    "lock.prompt": {
+      "fr": "Mot de passe",
+      "derja": "Mot de passe"
+    },
+    "lock.submit": {
+      "fr": "Entrer",
+      "derja": "Od5ol"
+    },
+    "lock.wrong": {
+      "fr": "Mot de passe incorrect",
+      "derja": "Mot de passe ghalet"
+    },
+    "lock.show": {
+      "fr": "Afficher le mot de passe",
+      "derja": "Werri el mot de passe"
+    },
+    "settings.lock": {
+      "fr": "Verrouiller le jeu",
+      "derja": "Sakker el jeu"
+    },
+    "settings.lockHint": {
+      "fr": "Le mot de passe sera demandé à la prochaine ouverture.",
+      "derja": "El mot de passe yetlab mara jeya."
+    }
+  }
+}

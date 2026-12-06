@@ -1,0 +1,435 @@
+{
+  "_comment": "Level 6: played in file order (levels.json: \"order\": \"sequential\"). 'en' = original text, kept for translators (not shown in the app). Derja translation to do.",
+  "cards": [
+    {
+      "id": "L6-Q01",
+      "level": 6,
+      "type": "question",
+      "text": {
+        "fr": "Côté sexe oral, comment te sens-tu quand c'est toi qui donnes : débutant·e, quelques essais, ou plutôt à l'aise ? Ou « je ne sais pas encore ».",
+        "en": "How confident do you feel about giving oral: totally new, tried it a few times, or reasonably comfortable? Or I don't know yet."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-Q02",
+      "level": 6,
+      "type": "question",
+      "text": {
+        "fr": "Qu'est-ce qui te détendrait le plus : qu'on te dise exactement quoi faire, ou recevoir quelques indications et être libre ensuite ?",
+        "en": "Which would relax you more: being told exactly what to do, or being given general directions and left to it?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-Q03",
+      "level": 6,
+      "type": "question",
+      "text": {
+        "fr": "Tu préfères les baisers mouillés, les lèvres sèches, ou un mélange des deux ?",
+        "en": "Do you prefer being kissed with wetness, dry lips, or a mix?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-Q04",
+      "level": 6,
+      "type": "question",
+      "text": {
+        "fr": "Qu'est-ce qui te tente le plus : faire languir lentement, un rythme ferme et régulier, ou un mélange des deux ?",
+        "en": "Which of these sounds best: slow teasing, firm consistent rhythm, or a mix of both?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-Q05",
+      "level": 6,
+      "type": "question",
+      "text": {
+        "fr": "Où veux-tu mes mains pendant que ma bouche est occupée : sur tes hanches, dans mes cheveux, dans les tiennes, ou libres ?",
+        "en": "Where do you want my hands to be while my mouth is busy — on your hips, in my hair, holding yours, or free?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-Q06",
+      "level": 6,
+      "type": "question",
+      "text": {
+        "fr": "Que penses-tu des sons : les tiens, les miens, ou ceux du moment lui-même ? Ou « je ne sais pas encore ».",
+        "en": "How do you feel about sound — yours, mine, or the noise of it? Or I don't know yet."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-Q07",
+      "level": 6,
+      "type": "question",
+      "text": {
+        "fr": "Tu préfères être prévenu·e avant qu'on descende sur toi, ou être surpris·e ?",
+        "en": "Do you want to be warned before someone goes down on you, or is being surprised better?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-Q08",
+      "level": 6,
+      "type": "question",
+      "text": {
+        "fr": "Dans quelle position serait-il le plus facile pour toi de recevoir : allongé·e sur le dos, assis·e, ou debout ?",
+        "en": "Which position sounds easiest for you to receive in: lying on your back, sitting up, or standing?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-Q09",
+      "level": 6,
+      "type": "question",
+      "text": {
+        "fr": "Que penses-tu des doigts en même temps que la bouche ? Ou « je ne sais pas encore ».",
+        "en": "How do you feel about fingers at the same time as a mouth? Or I don't know yet."
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-Q10",
+      "level": 6,
+      "type": "question",
+      "text": {
+        "fr": "Qu'est-ce qui t'aiderait à te sentir moins gêné·e pour recevoir : la lumière éteinte, une couverture, une douche avant, ou entendre que c'est vraiment désiré ?",
+        "en": "What would make you feel less self-conscious about receiving oral — lights off, a blanket, showering first, or being told it's wanted?"
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-C01",
+      "level": 6,
+      "type": "challenge",
+      "title": {
+        "fr": "Par-dessus le tissu",
+        "en": "Over the Fabric"
+      },
+      "text": {
+        "fr": "Caresse ton/ta partenaire par-dessus ses sous-vêtements avec deux doigts, toujours au même endroit, sans bouger ailleurs.",
+        "en": "Stroke them over underwear with two fingers, in the same spot, without moving elsewhere."
+      },
+      "duration": 120,
+      "details": {
+        "time": {
+          "fr": "Deux minutes.",
+          "en": "Two minutes."
+        },
+        "roles": {
+          "fr": "Tu donnes. Puis on échange.",
+          "en": "You give. Then swap."
+        },
+        "guidance": {
+          "fr": "Trouve l'endroit et restes-y. Une pression régulière vaut mieux que de vagabonder. Demande « là ? » une seule fois.",
+          "en": "Find the spot and stay. Consistent pressure beats wandering. Ask \"there?\" once."
+        },
+        "consent": {
+          "fr": "Les sous-vêtements restent. Ton/ta partenaire peut déplacer ta main.",
+          "en": "Underwear stays. They can move your hand."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-C02",
+      "level": 6,
+      "type": "challenge",
+      "title": {
+        "fr": "Sous le tissu",
+        "en": "Under the Fabric"
+      },
+      "text": {
+        "fr": "Le même endroit, peau contre peau, toujours avec deux doigts.",
+        "en": "The same spot, skin to skin, still with two fingers."
+      },
+      "duration": 120,
+      "details": {
+        "time": {
+          "fr": "Deux minutes.",
+          "en": "Two minutes."
+        },
+        "roles": {
+          "fr": "Tu donnes. Puis on échange.",
+          "en": "You give. Then swap."
+        },
+        "guidance": {
+          "fr": "Humecte le bout de tes doigts de salive. Plus lentement que ce qui te semble naturel.",
+          "en": "Use saliva on your fingertips. Slower than feels natural."
+        },
+        "consent": {
+          "fr": "Faites une courte pause si c'est trop intense, puis reprenez.",
+          "en": "Stop for a moment if it's overwhelming — then continue."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-C03",
+      "level": 6,
+      "type": "challenge",
+      "title": {
+        "fr": "Montre-moi le rythme",
+        "en": "Show the Rhythm"
+      },
+      "text": {
+        "fr": "Ton/ta partenaire pose sa main sur la tienne et la guide à sa vitesse pendant une minute, puis tu prends le relais en copiant exactement.",
+        "en": "They put their hand over yours and move it at their own speed for a minute, then you take over and copy it exactly."
+      },
+      "duration": 180,
+      "details": {
+        "time": {
+          "fr": "Une minute guidée, puis deux minutes à copier.",
+          "en": "One minute guided, two minutes copying."
+        },
+        "roles": {
+          "fr": "Ton/ta partenaire guide, tu copies. Puis inversez.",
+          "en": "They lead, you copy. Then reverse."
+        },
+        "guidance": {
+          "fr": "Reproduis le rythme, la pression et le trajet à l'identique. N'improvise pas.",
+          "en": "Match the rhythm, pressure, and path precisely. Don't improvise."
+        },
+        "consent": {
+          "fr": "Ton/ta partenaire peut reprendre la main à tout moment.",
+          "en": "They can take back control at any point."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-C04",
+      "level": 6,
+      "type": "challenge",
+      "title": {
+        "fr": "Lubrifiant",
+        "en": "Lube"
+      },
+      "text": {
+        "fr": "Mets du lubrifiant sur tes doigts et refais le défi « Sous le tissu » avec.",
+        "en": "Apply lube to your fingers and repeat \"Under the Fabric\" with it."
+      },
+      "duration": 180,
+      "details": {
+        "time": {
+          "fr": "Trois minutes.",
+          "en": "Three minutes."
+        },
+        "roles": {
+          "fr": "Tu donnes. Puis on échange.",
+          "en": "You give. Then swap."
+        },
+        "guidance": {
+          "fr": "Commence avec une petite quantité, ajoute-en si on te le demande. Des caresses lentes et à plat plutôt que rapides.",
+          "en": "A small amount first, more if asked. Slow, flat strokes rather than fast."
+        },
+        "consent": {
+          "fr": "Mettez-vous d'accord sur le type de lubrifiant avant. Une serviette en dessous.",
+          "en": "Agree the lube type first. A towel underneath."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-C05",
+      "level": 6,
+      "type": "challenge",
+      "title": {
+        "fr": "La bouche, premier passage",
+        "en": "Mouth, First Pass"
+      },
+      "text": {
+        "fr": "Descends sur ton/ta partenaire avec ta bouche seulement — sans les doigts — en commençant par de longs coups de langue à plat.",
+        "en": "Go down on them with your mouth only — no fingers — starting with long flat licks."
+      },
+      "duration": 180,
+      "details": {
+        "time": {
+          "fr": "Trois minutes.",
+          "en": "Three minutes."
+        },
+        "roles": {
+          "fr": "Tu donnes. Puis on échange, peu importe combien de temps ça dure.",
+          "en": "You give. Then swap, however long they last."
+        },
+        "guidance": {
+          "fr": "Commence large et lentement. Quand ton/ta partenaire réagit bien, reste à cet endroit. Même pression, même rythme.",
+          "en": "Start wide and slow. Stay in one area once they react well. Same pressure, same rhythm."
+        },
+        "consent": {
+          "fr": "Garde une main sur son ventre : il/elle peut la serrer pour te faire signe.",
+          "en": "One hand on their stomach so they can squeeze to signal."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-C06",
+      "level": 6,
+      "type": "challenge",
+      "title": {
+        "fr": "Bouche et doigts",
+        "en": "Mouth and Fingers"
+      },
+      "text": {
+        "fr": "Ajoute deux doigts, lentement, en plus de ta bouche.",
+        "en": "Add two fingers, slowly, alongside your mouth."
+      },
+      "duration": 180,
+      "details": {
+        "time": {
+          "fr": "Trois minutes.",
+          "en": "Three minutes."
+        },
+        "roles": {
+          "fr": "Tu donnes. Puis on échange.",
+          "en": "You give. Then swap."
+        },
+        "guidance": {
+          "fr": "La bouche continue ce qui marchait. Les doigts bougent lentement et restent peu profonds, sauf demande contraire.",
+          "en": "Mouth keeps doing what worked. Fingers move slowly and stay shallow until asked otherwise."
+        },
+        "consent": {
+          "fr": "Demande avant d'aller plus loin. Ton/ta partenaire peut te demander de retirer tes doigts.",
+          "en": "Ask before deeper. They can ask you to remove fingers."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-C07",
+      "level": 6,
+      "type": "challenge",
+      "title": {
+        "fr": "Sa main dans tes cheveux",
+        "en": "Their Hand in Your Hair"
+      },
+      "text": {
+        "fr": "Ton/ta partenaire tient doucement ta tête pendant que tu donnes, et guide la vitesse et la pression.",
+        "en": "They hold your head lightly while you give, guiding speed and pressure."
+      },
+      "estimate": 6,
+      "details": {
+        "time": {
+          "fr": "Jusqu'à ce qu'il/elle dise stop ou jouisse.",
+          "en": "Until they say stop or finish."
+        },
+        "roles": {
+          "fr": "Il/elle guide, tu suis. Puis on échange.",
+          "en": "They guide, you follow. Then swap."
+        },
+        "guidance": {
+          "fr": "Suis exactement la pression de sa main. Ne lutte pas contre elle.",
+          "en": "Follow the pressure of their hand exactly. Don't fight it."
+        },
+        "consent": {
+          "fr": "Décidez avant s'il/elle peut appuyer ou seulement guider.",
+          "en": "Agree whether they may push or only guide."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-C08",
+      "level": 6,
+      "type": "challenge",
+      "title": {
+        "fr": "Raconte-le",
+        "en": "Narrate It"
+      },
+      "text": {
+        "fr": "Pendant que tu donnes, remonte reprendre ton souffle et décris en une phrase ce que tu vas faire — puis fais-le.",
+        "en": "While giving, come up for air and describe in one sentence what you're about to do — then do it."
+      },
+      "estimate": 5,
+      "details": {
+        "time": {
+          "fr": "Deux descriptions, puis continue sans t'arrêter.",
+          "en": "Two narrations, then continue without stopping."
+        },
+        "roles": {
+          "fr": "Tu racontes. Puis ton/ta partenaire raconte à son tour.",
+          "en": "You narrate. Then they narrate on their turn."
+        },
+        "guidance": {
+          "fr": "Court et précis. Puis tu redescends aussitôt.",
+          "en": "Short and specific. Then straight back down."
+        },
+        "consent": {
+          "fr": "Tout ce qui est annoncé peut être changé.",
+          "en": "Anything announced can be swapped."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-C09",
+      "level": 6,
+      "type": "challenge",
+      "title": {
+        "fr": "La longue attente",
+        "en": "The Long Tease"
+      },
+      "text": {
+        "fr": "Amène ton/ta partenaire tout près du but, puis arrête-toi, recule et attends trente secondes avant de reprendre.",
+        "en": "Get them close, then stop, sit back, and wait thirty seconds before resuming."
+      },
+      "estimate": 6,
+      "details": {
+        "time": {
+          "fr": "Deux fois de suite.",
+          "en": "Two rounds of this."
+        },
+        "roles": {
+          "fr": "Tu contrôles. Puis il/elle te le fait.",
+          "en": "You control it. Then they do it to you."
+        },
+        "guidance": {
+          "fr": "Ralentis progressivement plutôt que de t'arrêter net. Pendant l'attente, garde une main immobile sur lui/elle.",
+          "en": "Slow down gradually rather than stopping dead. Keep one hand still on them while you wait."
+        },
+        "consent": {
+          "fr": "S'il/elle préfère aller jusqu'au bout, il/elle le dit et tu continues.",
+          "en": "If they'd rather finish, they can say so and you continue."
+        }
+      },
+      "is_active": true
+    },
+    {
+      "id": "L6-C10",
+      "level": 6,
+      "type": "challenge",
+      "title": {
+        "fr": "69, ou chacun son tour",
+        "en": "Sixty-Nine, or Take Turns"
+      },
+      "text": {
+        "fr": "Essayez le 69 pendant deux minutes. Si c'est trop, revenez au chacun son tour.",
+        "en": "Try sixty-nine for two minutes. If it's too much, go back to taking turns."
+      },
+      "duration": 120,
+      "details": {
+        "time": {
+          "fr": "Deux minutes, puis le verdict de chacun·e.",
+          "en": "Two minutes, then a verdict from both of you."
+        },
+        "roles": {
+          "fr": "Décidez d'abord qui est au-dessus, puis échangez.",
+          "en": "Agree who's on top first, then swap."
+        },
+        "guidance": {
+          "fr": "Celui ou celle qui est au-dessus contrôle la profondeur. Inutile de chercher à synchroniser vos rythmes.",
+          "en": "Whoever's on top controls depth. Don't rush to match speeds."
+        },
+        "consent": {
+          "fr": "Chacun·e peut arrêter plus tôt, sans discussion.",
+          "en": "Either can call time early with no debate."
+        }
+      },
+      "is_active": true
+    }
+  ]
+}
