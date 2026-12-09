@@ -64,6 +64,8 @@ export function startApp(root, game) {
     diceFromPlan: false, // dice opened from a plan item
     diceRolling: null, // { shown } while the die animates
     diceRules: false,
+    adminLevel: null, // card browser filters; null = all
+    adminType: null,
   };
   const anim = { seen: {}, touched: new Set() };
 
@@ -198,6 +200,7 @@ export function startApp(root, game) {
           settingsBtn(),
         )}
         <ul class="level-list">${tiles}${diceTile()}</ul>
+        ${game.unlockAll ? btn(t('admin.cards'), 'nav', { cls: 'text admin-link', extra: 'data-to="admin"' }) : ''}
         <footer class="journey">
           <span>${esc(t('levels.progress'))}</span>
           <div class="hearts">${hearts}</div>
@@ -650,7 +653,7 @@ export function startApp(root, game) {
           ${sw(game.state.sound, 'toggle-sound', t('settings.sound'))}
           <button class="row" data-action="nav" data-to="rules"><span>${icon('consent', { size: 20 })} ${esc(t('settings.rules'))}</span>${icon('chevron', { size: 20 })}</button>
           ${content.config.access ? `<button class="row stacked" data-action="lock"><span>${icon('lock', { size: 20 })} ${esc(t('settings.lock'))}</span><small>${esc(t('settings.lockHint'))}</small></button>` : ''}
-          ${content.config.adminUnlockAll ? `<h2 class="settings-heading">${esc(t('settings.admin'))}</h2>${sw(game.unlockAll, 'toggle-unlock-all', t('settings.unlockAll'))}` : ''}
+          ${content.config.adminUnlockAll ? `<h2 class="settings-heading">${esc(t('settings.admin'))}</h2>${sw(game.unlockAll, 'toggle-unlock-all', t('settings.unlockAll'))}${game.unlockAll ? `<button class="row" data-action="nav" data-to="admin"><span>${icon('cards', { size: 20 })} ${esc(t('admin.cards'))}</span>${icon('chevron', { size: 20 })}</button>` : ''}` : ''}
           <button class="row danger" data-action="reset"><span>${esc(t('settings.reset'))}</span></button>
         </section>
         <p class="version">BINATNA · v0.1</p>
@@ -671,6 +674,54 @@ export function startApp(root, game) {
       <div class="screen rules" style="${levelVars(content.level(2) ?? content.levels[0])}">
         ${topbar(iconBtn('back', 'nav', t('common.back'), 'data-to="settings"'), `<div class="topbar-title"><h1>${esc(t('settings.rules'))}</h1></div>`, '<span class="icon-btn-space"></span>')}
         <div class="rules-list">${sections}</div>
+      </div>`;
+  }
+
+  // ---------- admin: every card of every level, without playing ----------
+
+  function adminCard(c) {
+    const params = turnParams();
+    const others = game.config.languages.filter((l) => l.code !== lang() && c.text[l.code] && tr(c.text) !== c.text[l.code]);
+    const details = DETAIL_KEYS.filter((k) => c.details?.[k])
+      .map((k) => `<li>${icon(DETAIL_ICONS[k], { size: 16 })}<span><b>${esc(t(`detail.${k}`))}</b> ${esc(tr(c.details[k], params))}</span></li>`)
+      .join('');
+    return `
+      <li class="admin-card${c.isActive ? '' : ' off'}">
+        <p class="admin-meta"><b>${esc(c.id)}</b><span class="admin-type ${c.type}">${esc(t(`card.${c.type}`))}</span>${c.duration ? `<span>${icon('clock', { size: 14 })} ${formatTime(c.duration * 1000)}</span>` : ''}${c.isActive ? '' : `<span>${esc(t('admin.inactive'))}</span>`}</p>
+        ${c.title ? `<p class="admin-title">${esc(tr(c.title, params))}</p>` : ''}
+        <p class="admin-text">${esc(tr(c.text, params))}</p>
+        ${others.map((l) => `<p class="admin-other" lang="${esc(l.code)}" dir="${l.rtl ? 'rtl' : 'ltr'}">${esc(fill(c.text[l.code], params))}</p>`).join('')}
+        ${details ? `<ul class="admin-details">${details}</ul>` : ''}
+      </li>`;
+  }
+
+  function adminView() {
+    const match = (c) => ui.adminType == null || c.type === ui.adminType;
+    const sections = content.levels
+      .filter((l) => ui.adminLevel == null || l.level === ui.adminLevel)
+      .map((l) => ({ info: l, cards: content.cards.filter((c) => c.level === l.level && match(c)) }))
+      .filter((x) => x.cards.length);
+    const total = sections.reduce((n, x) => n + x.cards.length, 0);
+    const levelChip = (value, label, name) =>
+      `<button class="chip${ui.adminLevel === value ? ' on' : ''}" aria-pressed="${ui.adminLevel === value}" aria-label="${esc(name)}" data-action="admin-level" data-v="${value ?? ''}">${esc(label)}</button>`;
+    const typeBtn = (value, label) =>
+      `<button class="${ui.adminType === value ? 'on' : ''}" aria-pressed="${ui.adminType === value}" data-action="admin-type" data-v="${value ?? ''}">${esc(label)}</button>`;
+    return `
+      <div class="screen admin" style="${levelVars(content.level(2) ?? content.levels[0])}">
+        ${topbar(iconBtn('back', 'back-from-admin', t('common.back')), `<div class="topbar-title"><h1>${esc(t('admin.cards'))}</h1><p>${esc(t('admin.count', { n: total }))}</p></div>`, '<span class="icon-btn-space"></span>')}
+        <div class="admin-filters">
+          <div class="admin-levels">${levelChip(null, t('admin.all'), t('admin.allLevels'))}${content.levels.map((l) => levelChip(l.level, String(l.level), t('level.label', { level: l.level }))).join('')}</div>
+          <div class="segmented">${typeBtn(null, t('admin.allTypes'))}${typeBtn('question', t('admin.questions'))}${typeBtn('challenge', t('admin.challenges'))}</div>
+        </div>
+        ${sections
+          .map(
+            ({ info, cards }) => `
+          <section class="admin-section" style="${levelVars(info)}">
+            <h2><span class="admin-num">${info.level}</span>${esc(tr(info.name))} <small>${cards.length}</small></h2>
+            <ul>${cards.map(adminCard).join('')}</ul>
+          </section>`,
+          )
+          .join('')}
       </div>`;
   }
 
@@ -755,7 +806,7 @@ export function startApp(root, game) {
       location.replace('#/levels');
       return;
     }
-    if ((r === 'plan' && !content.planner) || (r === 'dice' && !game.isDiceUnlocked())) {
+    if ((r === 'plan' && !content.planner) || (r === 'dice' && !game.isDiceUnlocked()) || (r === 'admin' && !game.unlockAll)) {
       location.replace('#/');
       return;
     }
@@ -765,7 +816,7 @@ export function startApp(root, game) {
 
     anim.touched.clear();
     const view =
-      { home: homeView, levels: levelsView, game: gameView, plan: planSetupView, dice: diceView, settings: settingsView, rules: rulesView }[r] ?? homeView;
+      { home: homeView, levels: levelsView, game: gameView, plan: planSetupView, dice: diceView, settings: settingsView, rules: rulesView, admin: adminView }[r] ?? homeView;
     root.innerHTML = view() + overlays();
     for (const slot of Object.keys(anim.seen)) if (!anim.touched.has(slot)) delete anim.seen[slot];
     syncTimer();
@@ -1102,6 +1153,19 @@ export function startApp(root, game) {
       game.downgradeFace();
       startTimer({ id: `dice-${ds.face}`, duration: content.dice.downgradeSeconds });
       render();
+    },
+    'back-from-admin': () => go(ui.prevRoute === 'levels' ? 'levels' : 'settings'),
+    'admin-level': (el) => {
+      ui.adminLevel = el.dataset.v ? Number(el.dataset.v) : null;
+      sound('tap');
+      render();
+      window.scrollTo(0, 0);
+    },
+    'admin-type': (el) => {
+      ui.adminType = el.dataset.v || null;
+      sound('tap');
+      render();
+      window.scrollTo(0, 0);
     },
     'toggle-unlock-all': () => {
       game.setUnlockAll(!game.unlockAll);

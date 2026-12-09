@@ -73,7 +73,7 @@ This is a privacy screen, not access control. The site is static, so the JS and 
 ## Game rules (as implemented)
 
 - Level 1 is open; each next level unlocks once the previous one has been completed.
-- **Admin switch**: with `"admin": { "unlockAllToggle": true }` in `config.json`, Réglages shows "Débloquer tous les niveaux". It opens every level and the dice on this device and survives a reset. Set it to `false` before release: that hides the switch and ignores any saved value.
+- **Admin switch**: with `"admin": { "unlockAllToggle": true }` in `config.json`, Réglages shows "Débloquer tous les niveaux". It opens every level and the dice on this device and survives a reset. While it is on, "Toutes les cartes" (in Réglages and under the level list, `#/admin`) lists every card of every level, including inactive ones, with level and type filters. Set it to `false` before release: that hides the switch and ignores any saved value.
 - Starting a level (or replaying one) needs both players to tap "d'accord". Resuming a level in progress doesn't.
 - Cards are drawn at random from the level's unused cards (or in file order for sequential levels) and never repeat within a run.
   - **Passer** counts the card as played (no penalty).

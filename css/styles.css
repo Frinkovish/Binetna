@@ -52,7 +52,7 @@ h1, h2, p { margin: 0; }
   min-height: 100dvh;
   margin: 0 auto;
   background: var(--bg);
-  overflow-x: hidden;
+  overflow-x: clip; /* not "hidden": that would break position: sticky */
 }
 @media (min-width: 560px) {
   #app { box-shadow: 0 0 60px -20px rgba(112, 44, 80, 0.25); }
@@ -612,6 +612,29 @@ h1, h2, p { margin: 0; }
 .screen.error { justify-content: center; text-align: center; gap: 12px; }
 .screen.error h1 { font-size: 28px; }
 .screen.error pre { white-space: pre-wrap; text-align: start; background: var(--white); padding: 16px; border-radius: 14px; font-size: 13px; color: var(--danger); }
+
+/* ---------- Admin card browser ---------- */
+.admin-link { align-self: center; margin-bottom: 14px; }
+.screen.admin > .admin-filters { position: sticky; top: 0; z-index: 2; margin: 6px -20px 0; padding: 10px 20px 12px; background: var(--bg); display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.admin-levels { width: 100%; display: flex; flex-wrap: wrap; gap: 6px; }
+.admin-levels .chip { flex: 1 0 34px; min-height: 44px; padding: 0; border-radius: 12px; font-size: 15px; }
+.admin-levels .chip:first-child { flex-basis: 54px; }
+.admin-section ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.admin-section h2 { display: flex; align-items: center; gap: 10px; margin: 20px 4px 10px; font-size: 18px; font-weight: 800; }
+.admin-section h2 small { color: var(--muted); font-size: 14px; font-weight: 700; }
+.admin-num { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--lvl); color: var(--lvl-ink); font-size: 15px; }
+.admin-card { background: var(--white); border-radius: 16px; border-inline-start: 5px solid var(--lvl); padding: 14px 16px; box-shadow: var(--shadow-soft); }
+.admin-card.off { opacity: 0.55; }
+.admin-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: var(--muted); font-size: 12px; font-weight: 700; }
+.admin-meta span { display: inline-flex; align-items: center; gap: 4px; }
+.admin-type { padding: 2px 9px; border-radius: 999px; background: var(--lvl-softer); color: var(--ink); }
+.admin-type.challenge { background: var(--accent); color: var(--white); }
+.admin-title { margin-top: 8px; font-weight: 800; color: var(--accent); }
+.admin-text { margin-top: 6px; font-size: 16px; font-weight: 700; line-height: 1.4; }
+.admin-other { margin-top: 6px; color: var(--muted); font-size: 15px; font-weight: 600; line-height: 1.4; }
+.admin-section .admin-details { margin-top: 10px; gap: 6px; font-size: 14px; line-height: 1.4; }
+.admin-details li { display: flex; gap: 8px; }
+.admin-details .ic { flex: none; margin-top: 2px; color: var(--accent); }
 
 /* ---------- Password screen ---------- */
 .screen.lock { --accent: #B03F65; --lvl-softer: #FCEEF1; align-items: center; justify-content: center; gap: 34px; padding-bottom: 8vh; }

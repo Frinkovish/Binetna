@@ -472,6 +472,38 @@
     "settings.unlockAllOff": {
       "fr": "Déblocage normal rétabli",
       "derja": "Rja3na lel normal"
+    },
+    "admin.cards": {
+      "fr": "Toutes les cartes",
+      "derja": "El cartet lkol"
+    },
+    "admin.count": {
+      "fr": "{n} cartes",
+      "derja": "{n} carta"
+    },
+    "admin.all": {
+      "fr": "Tous",
+      "derja": "Lkol"
+    },
+    "admin.allLevels": {
+      "fr": "Tous les niveaux",
+      "derja": "El niveauwet lkol"
+    },
+    "admin.allTypes": {
+      "fr": "Tout",
+      "derja": "Lkol"
+    },
+    "admin.questions": {
+      "fr": "Questions",
+      "derja": "As2la"
+    },
+    "admin.challenges": {
+      "fr": "Défis",
+      "derja": "Ta7adiyet"
+    },
+    "admin.inactive": {
+      "fr": "Désactivée",
+      "derja": "Mouch active"
     }
   }
 }

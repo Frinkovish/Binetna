@@ -139,7 +139,7 @@ Les textes des dés sont traduits en français depuis l'anglais (gardé dans `en
 | `progression.requireBothPlayersToStartLevel` | `false` pour supprimer la double confirmation. |
 | `showTranslationByDefault` / `soundEffectsByDefault` | Valeurs par défaut des réglages. |
 | `features` | Fonctions activées : `planner` (soirée guidée) et `dice` (dés). Supprimez une ligne pour désactiver la fonction. |
-| `admin.unlockAllToggle` | `true` : affiche l'interrupteur « Débloquer tous les niveaux » dans les Réglages (section Admin), pratique pour tester. Il ouvre aussi les dés. `false` le cache et le désactive pour tout le monde, à mettre avant la version publique. |
+| `admin.unlockAllToggle` | `true` : affiche l'interrupteur « Débloquer tous les niveaux » dans les Réglages (section Admin), pratique pour tester. Il ouvre aussi les dés et la page « Toutes les cartes », pour relire toutes les cartes de tous les niveaux sans jouer. `false` le cache et le désactive pour tout le monde, à mettre avant la version publique. |
 | `access.passwordHash` | Mot de passe demandé à l'ouverture (voir ci-dessous). Supprimez le bloc `access` pour ne plus demander de mot de passe. |
 
 ### Changer le mot de passe
